@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="400" viewBox="0 0 1200 400"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">百里觅码 · 开源仓库全览</title>
+  <desc id="hero-desc">按期号倒序整理的 GitHub 宝藏开源项目索引站，共收录 142 个精选仓库与 8 大领域，一句话中文看懂核心用途，右侧展示最新期号 #147、#146、#145 真实索引卡片。</desc>
+
+  <defs>
+    <pattern id="paper-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#15161a" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+
+  <!-- Base warm paper canvas -->
+  <rect width="1200" height="400" rx="22" fill="#f6f3ec"/>
+  <rect width="1200" height="400" rx="22" fill="url(#paper-dots)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="21.25" fill="none" stroke="#d9d4c7" stroke-width="1.5"/>
+
+  <!-- Top subtle seal accent bar on left -->
+  <rect x="56" y="0" width="96" height="4" rx="2" fill="#c93b2b"/>
+
+  <!-- Left column: Identity & real summary -->
+  <g id="hero-identity" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <!-- Eyebrow tag -->
+    <rect x="56" y="42" width="388" height="34" rx="17" fill="#f3e1db" stroke="#e4c3b9" stroke-width="1"/>
+    <circle cx="75" cy="59" r="4.5" fill="#c93b2b"/>
+    <text x="89" y="65"
+          font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+          font-size="18" font-weight="600" fill="#a42a1d">BAILICODE / HUB · REVERSE INDEX</text>
+
+    <!-- Display title -->
+    <text x="56" y="144" font-size="52" font-weight="700" fill="#15161a">百里觅码</text>
+    <text x="56" y="204" font-size="44" font-weight="700" fill="#c93b2b">开源仓库全览</text>
+
+    <!-- Value description -->
+    <text x="56" y="250" font-size="21" font-weight="400" fill="#434752">按期号倒序整理的 GitHub 宝藏开源项目索引站</text>
+    <text x="56" y="282" font-size="21" font-weight="400" fill="#434752">一句话中文看懂核心用途 · 分类与多标签直达源码</text>
+
+    <!-- Fact chips -->
+    <g transform="translate(56 306)">
+      <rect x="0" y="0" width="144" height="36" rx="8" fill="#ede8dc" stroke="#d9d4c7" stroke-width="1"/>
+      <text x="72" y="25" text-anchor="middle" font-size="18" font-weight="600" fill="#15161a">142 精选仓库</text>
+
+      <rect x="156" y="0" width="106" height="36" rx="8" fill="#ede8dc" stroke="#d9d4c7" stroke-width="1"/>
+      <text x="209" y="25" text-anchor="middle" font-size="18" font-weight="600" fill="#15161a">8 大领域</text>
+
+      <rect x="274" y="0" width="166" height="36" rx="8" fill="#ede8dc" stroke="#d9d4c7" stroke-width="1"/>
+      <text x="357" y="25" text-anchor="middle" font-size="18" font-weight="600" fill="#15161a">纯静态 · 零限流</text>
+    </g>
+
+    <!-- Motif: 8 category color dots + episode span -->
+    <g transform="translate(56 369)">
+      <circle cx="6" cy="0" r="5" fill="#c93b2b"/>
+      <circle cx="24" cy="0" r="5" fill="#8c3b9c"/>
+      <circle cx="42" cy="0" r="5" fill="#1e66a8"/>
+      <circle cx="60" cy="0" r="5" fill="#1e7c5a"/>
+      <circle cx="78" cy="0" r="5" fill="#b5521d"/>
+      <circle cx="96" cy="0" r="5" fill="#b8326a"/>
+      <circle cx="114" cy="0" r="5" fill="#9e6b14"/>
+      <circle cx="132" cy="0" r="5" fill="#2d6a6a"/>
+      <text x="154" y="6"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" fill="#6c707d">#147 → #3 倒序索引</text>
+    </g>
+  </g>
+
+  <!-- Right column: 3 real latest repository cards -->
+  <g id="hero-cards" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <!-- Card 1: #147 rscode -->
+    <g transform="translate(640 32)">
+      <rect x="4" y="5" width="504" height="104" rx="14" fill="#15161a" fill-opacity="0.06"/>
+      <rect x="0" y="0" width="504" height="104" rx="14" fill="#fffdf8" stroke="#d9d4c7" stroke-width="1.2"/>
+      <rect x="18" y="14" width="60" height="26" rx="6" fill="#f3e1db"/>
+      <text x="48" y="33" text-anchor="middle"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" font-weight="600" fill="#a42a1d">#147</text>
+      <circle cx="95" cy="27" r="4.5" fill="#1e66a8"/>
+      <text x="107" y="33" font-size="18" fill="#434752">开发工具</text>
+      <text x="484" y="33" text-anchor="end"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" font-weight="600" fill="#b7791f">★ 14.2k</text>
+      <text x="18" y="66" font-size="20" font-weight="700" fill="#15161a">Rust 原生重写 VS Code，内存省 80%</text>
+      <text x="18" y="92"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" fill="#6c707d">rokartur/rscode · Rust</text>
+    </g>
+
+    <!-- Card 2: #146 context-mode -->
+    <g transform="translate(640 148)">
+      <rect x="4" y="5" width="504" height="104" rx="14" fill="#15161a" fill-opacity="0.06"/>
+      <rect x="0" y="0" width="504" height="104" rx="14" fill="#fffdf8" stroke="#d9d4c7" stroke-width="1.2"/>
+      <rect x="18" y="14" width="60" height="26" rx="6" fill="#f3e1db"/>
+      <text x="48" y="33" text-anchor="middle"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" font-weight="600" fill="#a42a1d">#146</text>
+      <circle cx="95" cy="27" r="4.5" fill="#c93b2b"/>
+      <text x="107" y="33" font-size="18" fill="#434752">Agent / 技能</text>
+      <text x="484" y="33" text-anchor="end"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" font-weight="600" fill="#b7791f">★ 43.2k</text>
+      <text x="18" y="66" font-size="20" font-weight="700" fill="#15161a">本地上下文压缩，AI 编程省 99% 额度</text>
+      <text x="18" y="92"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" fill="#6c707d">mksglu/context-mode · JavaScript</text>
+    </g>
+
+    <!-- Card 3: #145 Luna-Translator -->
+    <g transform="translate(640 264)">
+      <rect x="4" y="5" width="504" height="104" rx="14" fill="#15161a" fill-opacity="0.06"/>
+      <rect x="0" y="0" width="504" height="104" rx="14" fill="#fffdf8" stroke="#d9d4c7" stroke-width="1.2"/>
+      <rect x="18" y="14" width="60" height="26" rx="6" fill="#f3e1db"/>
+      <text x="48" y="33" text-anchor="middle"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" font-weight="600" fill="#a42a1d">#145</text>
+      <circle cx="95" cy="27" r="4.5" fill="#b8326a"/>
+      <text x="107" y="33" font-size="18" fill="#434752">影音 / 设计</text>
+      <text x="484" y="33" text-anchor="end"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" font-weight="600" fill="#b7791f">★ 8.7k</text>
+      <text x="18" y="66" font-size="20" font-weight="700" fill="#15161a">开源实时语音同传，双语字幕加播报</text>
+      <text x="18" y="92"
+            font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
+            font-size="18" fill="#6c707d">VUILabsAI/Luna-Translator · TS</text>
+    </g>
+  </g>
+</svg>

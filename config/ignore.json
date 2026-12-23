@@ -1,0 +1,31 @@
+{
+  "description": "Directories under E:\\剪辑\\shorts excluded from the published GitHub repo catalog. Edit freely to restore or hide items; source folders are never modified.",
+  "folders": {
+    "0.template": {
+      "reason": "项目模板目录，非开源仓库"
+    },
+    "13.youtube-png": {
+      "reason": "YouTube 封面更换操作技巧视频，非 GitHub 仓库"
+    },
+    "58.up": {
+      "reason": "与 59.up 重复收录同一仓库 byoungd/up，保留期号更新的 59.up",
+      "duplicateOf": "59.up"
+    },
+    "62.rea": {
+      "reason": "与 66.rea 重复收录同一仓库 morluto/rea，保留含完整文案的 66.rea",
+      "duplicateOf": "66.rea"
+    },
+    "113.mdldm-maitian": {
+      "reason": "视频号播放量数据分析内容，非 GitHub 仓库"
+    },
+    "116.mdldm-maitian-hook": {
+      "reason": "视频号数据复盘衍生篇，非 GitHub 仓库"
+    },
+    "140.monthly-viral-top8": {
+      "reason": "月榜 8 仓库盘点合集，非单一仓库条目"
+    },
+    "141.liang-jiecai-donation": {
+      "reason": "GoFundMe 公开筹款资讯视频，非 GitHub 仓库"
+    }
+  }
+}

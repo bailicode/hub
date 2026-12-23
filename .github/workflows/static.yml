@@ -1,0 +1,71 @@
+name: Deploy static content to Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run L1-L2 mechanical gates
+        run: |
+          pnpm run validate:data
+          pnpm run typecheck
+          pnpm run lint
+          pnpm run test
+
+      - name: Build production bundle
+        run: pnpm run build
+
+      - name: Verify /hub/ asset paths in dist/index.html
+        run: |
+          if grep -q '/github/assets/' dist/index.html; then
+            echo "::error::Guardrail failure: dist/index.html contains legacy /github/assets/ instead of /hub/assets/!"
+            exit 1
+          fi
+          if ! grep -q '"/hub/assets/' dist/index.html; then
+            echo "::error::Guardrail failure: dist/index.html missing /hub/assets/ bundle reference!"
+            exit 1
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./dist"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

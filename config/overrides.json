@@ -1,0 +1,782 @@
+{
+  "description": "Manually verified GitHub URLs, concise Chinese one-liners, categories, and tags keyed by folderName (e.g. '7.claude-seo'). Never overwritten by pnpm sync.",
+  "items": {
+    "3.cf-computer": {
+      "fullName": "cloudflare/computer",
+      "oneLiner": "Cloudflare 开源的 AI 专属云端虚拟电脑，零硬盘依赖随开随用",
+      "summary": "专为 AI 智能体打造的云端虚拟电脑环境，免本地硬盘依赖，开箱运行代码与浏览器任务。",
+      "category": "dev-tools",
+      "tags": ["AI Agent", "沙盒环境", "云端电脑"]
+    },
+    "4.superpowers": {
+      "fullName": "obra/superpowers",
+      "oneLiner": "10+ AI 编程工具通用的工程化开发方法论与技能工作流集合",
+      "summary": "为 Claude Code、Codex 等编码智能体提供从规划、TDD 测试驱动到代码审查的全套高可靠工程技能。",
+      "category": "ai-agent",
+      "tags": ["Claude Code", "Skill 技能", "AI Agent", "效率工具"]
+    },
+    "5.authentik": {
+      "fullName": "goauthentik/authentik",
+      "oneLiner": "开源自托管统一身份认证与单点登录（SSO）运维平台",
+      "summary": "支持 OIDC、SAML、LDAP、Proxy Auth 等多种协议的开源企业级身份提供商，一键纳管自建服务登录权限。",
+      "category": "security-re",
+      "tags": ["安全隐私", "本地部署", "SSO", "Go"]
+    },
+    "6.wenyi": {
+      "fullName": "BigDawnGhost/wenyi",
+      "oneLiner": "文译：AI 文学与电子书翻译工具，原样保留原文格式与排版",
+      "summary": "面向长篇小说、电子书和文学作品的开源 AI 翻译工具，解决机翻丢排版、上下文割裂的痛点。",
+      "category": "curated-life",
+      "tags": ["大模型", "翻译", "电子书"]
+    },
+    "7.claude-seo": {
+      "fullName": "AgriciDaniel/claude-seo",
+      "oneLiner": "Claude Code 开源 SEO 审计插件，内置 25+ 技能并行分析网站",
+      "summary": "将技术 SEO 审查、结构化数据、关键词与内容质量检测封装为 Claude Code 技能与多代理并行审查流。",
+      "category": "ai-agent",
+      "tags": ["Claude Code", "Skill 技能", "SEO", "AI Agent"]
+    },
+    "8.claude-video": {
+      "fullName": "bradautomates/claude-video",
+      "oneLiner": "让 Claude 直接看懂视频的开源插件，40 分钟视频 0.5 秒抽完帧",
+      "summary": "赋予 Claude Code 理解本地与在线视频的能力，高速抽帧并结合字幕完成视频分析、总结与拆解。",
+      "category": "ai-agent",
+      "tags": ["Claude Code", "音视频", "AI Agent"]
+    },
+    "9.kage": {
+      "fullName": "tamnd/kage",
+      "oneLiner": "离线网页镜像归档工具：剥离 JS 留存干净本地副本，防网页失效",
+      "summary": "把任意网页静默镜像为无冗余脚本的轻量离线副本，原网站关闭或 404 后依然可以完整查阅。",
+      "category": "system-net",
+      "tags": ["网页归档", "本地部署", "效率工具"]
+    },
+    "10.nvidiaProfileInspector": {
+      "fullName": "Orbmu2k/nvidiaProfileInspector",
+      "oneLiner": "解锁 NVIDIA 显卡隐藏驱动参数的开源高级调校工具",
+      "summary": "Windows 平台经典开源工具，可直接读写 NVIDIA 驱动底层隐藏配置项，精细优化游戏画质、帧率与功耗。",
+      "category": "system-net",
+      "tags": ["显卡调优", "Windows", "桌面应用"]
+    },
+    "11.smolvm": {
+      "fullName": "smol-machines/smolvm",
+      "oneLiner": "200 毫秒极速冷启动的可嵌入轻量虚拟机，默认断网安全隔离",
+      "summary": "兼具 Docker 般速度与虚拟机级硬件隔离的微型 VM 引擎，可嵌入应用安全运行不受信任的代码与 AI Agent。",
+      "category": "dev-tools",
+      "tags": ["虚拟机", "安全隐私", "Rust", "AI Agent"]
+    },
+    "12.gopass": {
+      "fullName": "gopasspw/gopass",
+      "oneLiner": "面向极客与团队的命令行密码管理器，GPG 加密加 Git 版本追踪",
+      "summary": "Go 编写的跨平台终端密码库，用 GPG/Age 强加密并通过 Git 同步每次密码修改历史，适合开发团队共享密钥。",
+      "category": "security-re",
+      "tags": ["安全隐私", "CLI 终端", "Go", "密码管理"]
+    },
+    "14.Paperclip": {
+      "fullName": "paperclipai/paperclip",
+      "oneLiner": "把多个 AI 智能体编成虚拟公司团队协作的开源编排平台",
+      "summary": "围绕组织架构、目标拆解与任务协作设计的开源多 Agent 工作台，让不同角色的智能体协同交付项目。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "多智能体", "TypeScript"]
+    },
+    "14.5.semantica": {
+      "fullName": "semantica-agi/semantica",
+      "oneLiner": "给大模型加一层可追溯上下文语义图谱，每次 AI 决策都带证据链",
+      "summary": "图原生语义层引擎，将 AI 推理与决策过程沉淀为可审计、可解释的证据节点，适合金融、医疗与法务场景。",
+      "category": "ai-llm",
+      "tags": ["知识库/RAG", "大模型", "Python", "本地部署"]
+    },
+    "15.openwork": {
+      "fullName": "different-ai/openwork",
+      "oneLiner": "Claude Cowork 的开源替代品，通过 MCP 统一接入多家主流 Agent",
+      "summary": "免去切换 AI 工具反复重装配置的烦恼，支持把 OpenWork 与 MCP 工具无缝接入多种桌面编码与办公智能体。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "MCP", "桌面应用"]
+    },
+    "16.macro": {
+      "fullName": "macro-inc/macro",
+      "oneLiner": "把邮件、聊天、文档、任务与 CRM 融为一体的开源 AI 团队工作台",
+      "summary": "用一个统一开源工作区替代五款割裂的 SaaS 办公软件，通过 @ 引用与共享 AI 记忆打通团队上下文。",
+      "category": "dev-tools",
+      "tags": ["效率工具", "AI Agent", "协作办公"]
+    },
+    "17.agent-skills": {
+      "fullName": "addyosmani/agent-skills",
+      "oneLiner": "Google 工程师开源的 24 个生产级 AI 编程技能规范包",
+      "summary": "覆盖架构设计、调试、性能审查与测试验证的 24 套工程技能，约束 AI 编程每一步都有据可依。",
+      "category": "ai-agent",
+      "tags": ["Skill 技能", "Claude Code", "AI Agent"]
+    },
+    "18.unsloth": {
+      "fullName": "unslothai/unsloth",
+      "oneLiner": "开源大模型极速微调框架，显存占用直降 70% 且训练提速 2 倍",
+      "summary": "通过手写 Triton 内核优化主流开源 LLM（Llama/Qwen/DeepSeek 等）的 LoRA 与强化学习微调，消费级显卡也能练模型。",
+      "category": "ai-llm",
+      "tags": ["大模型", "Python", "模型微调"]
+    },
+    "19.diagram-design": {
+      "fullName": "cathrynlavery/diagram-design",
+      "oneLiner": "面向 Claude Code / Codex 的出版级图表设计技能，覆盖 27 种版式",
+      "summary": "60 秒读取品牌视觉风格，用结构化规范让 AI 生成具备 Figma 质感的架构图、信息图与流程图。",
+      "category": "media-design",
+      "tags": ["PPT/设计", "Skill 技能", "Claude Code"]
+    },
+    "20.OmniRoute": {
+      "fullName": "cheaper-inference/OmniRoute",
+      "oneLiner": "开源多模型统一路由网关：聚合数百家 AI 供应商，限流自动切换",
+      "summary": "一个兼容接口直连 300+ 大模型服务与免费额度池，支持自动故障转移、配额管理与成本优化。",
+      "category": "ai-llm",
+      "tags": ["大模型", "API 网关", "本地部署"]
+    },
+    "21.Multica": {
+      "fullName": "multica-ai/multica",
+      "oneLiner": "像指派同事一样给 AI 编程助手分配 Issue 的开源协同平台",
+      "summary": "打通项目管理与编码智能体，直接把任务单派发给 AI 自动认领、写代码并提交成果。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "协作办公", "效率工具"]
+    },
+    "22.awesome-llm-apps": {
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "oneLiner": "精选 100+ 可直接克隆运行的实战大模型与 RAG / Agent 应用集合",
+      "summary": "覆盖多模态、RAG 知识库、多智能体与本地模型的开源实战项目代码库，开箱即跑、极适合二开学习。",
+      "category": "curated-life",
+      "tags": ["开源清单", "大模型", "AI Agent", "Python"]
+    },
+    "23.free-for-dev": {
+      "fullName": "ripienaar/free-for-dev",
+      "oneLiner": "独立开发者零成本军火库：全球免费云服务、数据库与 SaaS 全清单",
+      "summary": "持续维护的开发者免费额度百科全书，涵盖托管、CDN、邮件、监控、数据库与 CI/CD 等数百项免费资源。",
+      "category": "curated-life",
+      "tags": ["开源清单", "独立开发", "效率工具"]
+    },
+    "24.mattpocock-skills": {
+      "fullName": "mattpocock/skills",
+      "oneLiner": "TS 大神 Matt Pocock 开源的 25 个高频实战 AI 编程工程技能",
+      "summary": "从需求访谈（grill-me）、TDD、PRD 拆解到架构重构，沉淀一线日常高频使用的完整 Agent Skill 库。",
+      "category": "ai-agent",
+      "tags": ["Skill 技能", "Claude Code", "TypeScript"]
+    },
+    "25.gods-eye-view": {
+      "fullName": "bilawalsidhu/gods-eye-view",
+      "oneLiner": "浏览器端开源侦察卫星视角模拟器，实时融合全球地理与轨迹数据",
+      "summary": "纯浏览器运行的上帝视角 3D 地理空间态势可视化项目，带来电影级轨道卫星观测与图层叠加体验。",
+      "category": "media-design",
+      "tags": ["3D 可视化", "地理空间", "TypeScript"]
+    },
+    "26.ai-job-search": {
+      "fullName": "ai-job-search-dev/ai-job-search",
+      "oneLiner": "本地运行的 AI 求职与简历优化助手，自动核查 ATS 筛选兼容性",
+      "summary": "在本地机器上自动分析职位 JD、反复打磨简历并验证 PDF 能否被企业 ATS 系统准确解析的求职工具链。",
+      "category": "data-quant",
+      "tags": ["AI Agent", "求职简历", "效率工具"]
+    },
+    "27.plane": {
+      "fullName": "makeplane/plane",
+      "oneLiner": "对标 Jira / Linear 的开源自托管项目管理与敏捷迭代全家桶",
+      "summary": "支持看板、周期冲刺、文档 Wiki 与工作流自动化的现代开源项目协作系统，适合团队私有化部署。",
+      "category": "dev-tools",
+      "tags": ["项目管理", "本地部署", "TypeScript", "Python"]
+    },
+    "28.awesome-gpt-image-2": {
+      "fullName": "freestylefly/awesome-gpt-image-2",
+      "oneLiner": "GPT Image 2 / 2.5 工程化提示词与 520+ 可复用生图案例库",
+      "summary": "以 Prompt as Code 理念拆解数百个高质量生图案例为模块化零件，涵盖海报、UI、插画与商业摄影。",
+      "category": "curated-life",
+      "tags": ["开源清单", "PPT/设计", "大模型"]
+    },
+    "29.FreeToken": {
+      "fullName": "FlashML-org/FreeToken",
+      "oneLiner": "消费级显卡跑超大参数模型的开源本地推理引擎，榨干单机算力",
+      "summary": "把数据中心级的模型分片与卸载调度技术带到个人游戏本与台式机，突破显存墙流畅运行大模型。",
+      "category": "ai-llm",
+      "tags": ["大模型", "本地部署", "推理优化"]
+    },
+    "30.free-claude-code": {
+      "fullName": "Alishahryar1/free-claude-code",
+      "oneLiner": "一键接入数十家免费模型供应商，零成本畅用 Claude Code / Codex",
+      "summary": "聚合 50+ 兼容接口与免费额度渠道，无需官方高价订阅即可配置 Claude Code、VSCode 等 AI 编程客户端。",
+      "category": "ai-agent",
+      "tags": ["Claude Code", "大模型", "API 网关"]
+    },
+    "31.utopia": {
+      "fullName": "deeplethe/utopia",
+      "oneLiner": "开源企业级世界模型与可溯源知识引擎，每条答案直达原文出处",
+      "summary": "无需再翻聊天记录找依据，将企业零散信息组织为可点击核对原文出处的结构化认知底座。",
+      "category": "ai-llm",
+      "tags": ["大模型", "知识库/RAG", "本地部署"]
+    },
+    "32.timesfm": {
+      "fullName": "google-research/timesfm",
+      "oneLiner": "Google 开源的时间序列基础预测模型，零样本预测销量流量走势",
+      "summary": "由 Google Research 预训练的通用时序大模型，大幅压缩参数同时成倍扩展上下文记忆窗口，开箱预测趋势。",
+      "category": "ai-llm",
+      "tags": ["大模型", "Python", "时序预测"]
+    },
+    "33.arcbox": {
+      "fullName": "arcboxlabs/arcbox",
+      "oneLiner": "为 AI Agent 提供独立内核隔离的微虚拟机沙盒，冷启动 <200ms",
+      "summary": "每个智能体独享真实 Linux 内核与隔离环境，兼具极速启动与强于普通容器的安全边界。",
+      "category": "dev-tools",
+      "tags": ["虚拟机", "AI Agent", "安全隐私"]
+    },
+    "34.VoiceStudio": {
+      "fullName": "debpalash/VoiceStudio",
+      "oneLiner": "开源离线语音合成工作站（ElevenLabs 替代），内置 16 种 TTS 引擎",
+      "summary": "完全在本地运行的语音配音与声音克隆工具，整合十余款开源 TTS 模型，无需付费云端配音 API。",
+      "category": "media-design",
+      "tags": ["音视频", "本地部署", "语音合成"]
+    },
+    "35.ian-xiaohei-illustrations": {
+      "fullName": "helloianneo/ian-xiaohei-illustrations",
+      "oneLiner": "中文「小黑手绘风」文章配图生成技能：先拆认知锚点再画隐喻图",
+      "summary": "16:9 白底手绘搭配克制红橙蓝批注的公众号/博客配图 Agent Skill，自动拆解 4-8 张核心视觉隐喻。",
+      "category": "media-design",
+      "tags": ["PPT/设计", "Skill 技能", "内容创作"]
+    },
+    "36.dashi-ppt-skill": {
+      "fullName": "chuspeeism/dashi-ppt-skill",
+      "oneLiner": "浏览器内所见即所得微调的 AI PPT 生成技能，内置上千种专业版式",
+      "summary": "告别改一个字重做整页 PPT 的烦恼，AI 先生成精美 HTML 幻灯片，支持浏览器直接点选编辑再导出。",
+      "category": "media-design",
+      "tags": ["PPT/设计", "Skill 技能", "AI Agent"]
+    },
+    "37.floral-notepaper": {
+      "fullName": "Achilng/floral-notepaper",
+      "oneLiner": "花笺：Ctrl+Space 秒呼出的轻量跨平台桌面 Markdown 便签工具",
+      "summary": "无需打开笨重笔记软件，快捷键瞬间唤出优雅桌面浮窗随手记录灵感，原生支持 Markdown 实时渲染。",
+      "category": "system-net",
+      "tags": ["桌面应用", "效率工具", "笔记工具"]
+    },
+    "38.html-ppt-skill": {
+      "fullName": "lewislulu/html-ppt-skill",
+      "oneLiner": "HTML PPT Studio 技能：24 套主题与演讲者双屏同步的网页演示文稿",
+      "summary": "让 AI 直接生成电影感 HTML 幻灯片，内置 31 种版式，按 S 键即可开启演讲者提词屏与观众屏像素级同步。",
+      "category": "media-design",
+      "tags": ["PPT/设计", "Skill 技能", "效率工具"]
+    },
+    "39.guizang-ppt-skill": {
+      "fullName": "op7418/guizang-ppt-skill",
+      "oneLiner": "归藏开源的高颜值 HTML 幻灯片生成技能，22 种视觉风格一键直出",
+      "summary": "内置精心调校的配色系统与发布会级排版模板，输入大纲即可让 AI 稳定输出高级感演示文稿。",
+      "category": "media-design",
+      "tags": ["PPT/设计", "Skill 技能", "AI Agent"]
+    },
+    "40.wechat-intelligence-hub": {
+      "fullName": "Rion-Wu-tech/wechat-intelligence-hub",
+      "oneLiner": "本地优先的微信情报聚合系统：只读不注入，自动生成群聊与资讯日报",
+      "summary": "安全只读分析本地信息源，结合大模型自动提炼高价值话题、要点摘要与每日情报简报。",
+      "category": "data-quant",
+      "tags": ["爬虫/数据", "本地部署", "大模型"]
+    },
+    "41.AutoHedge": {
+      "fullName": "The-Swarm-Corporation/AutoHedge",
+      "oneLiner": "开源多智能体自动化对冲基金框架，分钟级搭建 AI 投研风控流水线",
+      "summary": "用研究、量化分析、风控与执行多个协作 Agent 模拟对冲基金投研流程，输出可追踪的交易策略评估。",
+      "category": "data-quant",
+      "tags": ["量化/金融", "AI Agent", "Python"]
+    },
+    "42.holo-card-studio": {
+      "fullName": "EverettFish/holo-card-studio",
+      "oneLiner": "一句话或上传参考图即可定制 3D 镭射全息闪卡的开源创意工坊",
+      "summary": "把文字描述与图片渲染为带真实光影折射效果的收藏级全息卡牌，支持实时交互预览与高清导出。",
+      "category": "media-design",
+      "tags": ["PPT/设计", "3D 可视化", "创意工具"]
+    },
+    "43.uptime-kuma": {
+      "fullName": "louislam/uptime-kuma",
+      "oneLiner": "高颜值自托管服务可用性监控面板，一条命令跑起来无需学 Grafana",
+      "summary": "支持 HTTP/TCP/Ping/DNS/Docker 容器监控与 90+ 通知渠道，几分钟搭出专业的状态页与告警系统。",
+      "category": "system-net",
+      "tags": ["本地部署", "运维监控", "TypeScript"]
+    },
+    "44.TikTokDownloader": {
+      "fullName": "JoeanAmier/TikTokDownloader",
+      "oneLiner": "开源全功能抖音 / TikTok 无水印视频、图集与直播数据采集下载器",
+      "summary": "复制链接即可批量下载无水印原画视频、合集作品、评论数据与直播流，支持多种格式导出保存。",
+      "category": "media-design",
+      "tags": ["下载工具", "音视频", "Python"]
+    },
+    "45.buzz": {
+      "fullName": "block/buzz",
+      "oneLiner": "Block 开源的人机协作蜂巢通讯平台：给每个 AI Agent 独立身份与频道权限",
+      "summary": "专为人类与多智能体协同设计的通信工作区，让 Agent 拥有独立密钥、细粒度频道权限与可审计操作流。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "协作办公", "多智能体"]
+    },
+    "46.openfang": {
+      "fullName": "RightNow-AI/openfang",
+      "oneLiner": "开源 Agent 操作系统：多定时任务后台自主运转，主动汇报至 Telegram",
+      "summary": "不止被动听指令，内置多个可定时巡检、采集与执行的自主工作模块，让智能体全天候替你干活。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "自动化", "本地部署"]
+    },
+    "47.hypit": {
+      "fullName": "hypit-ai/hypit",
+      "oneLiner": "AI 短视频爆款批量裂变工具：一条命令完成换词、换脸与 B-roll 重组",
+      "summary": "面向营销与内容团队的开源 Agent 视频引擎，将单条验证过的爆款脚本快速批量衍生出多种创意变体。",
+      "category": "media-design",
+      "tags": ["音视频", "AI Agent", "内容创作"]
+    },
+    "48.WeKnora": {
+      "fullName": "Tencent/WeKnora",
+      "oneLiner": "腾讯开源的文档理解与深度 RAG 知识库问答框架，支持私有化部署",
+      "summary": "针对复杂 PDF、Word 与多模态企业文档打造的高精度检索增强问答系统，开箱对接多种本地与云端大模型。",
+      "category": "ai-llm",
+      "tags": ["知识库/RAG", "大模型", "本地部署", "Go"]
+    },
+    "49.archify": {
+      "fullName": "tt-a1i/archify",
+      "oneLiner": "把想法、方案或真实代码库一键生成可交互、可校验的系统架构地图",
+      "summary": "告别纯手绘静态框图，AI 自动分析代码结构与架构依赖并生成支持缩放探索与一致性校验的可视化架构图。",
+      "category": "dev-tools",
+      "tags": ["PPT/设计", "架构图", "效率工具"]
+    },
+    "50.HowToLiveBetter": {
+      "fullName": "eternity4719/HowToLiveBetter",
+      "oneLiner": "498 条硬核人生实用说明书：覆盖健康急救、理财防坑、医保与法律红线",
+      "summary": "结构化整理从出生到养老的高性价比生活指南，涵盖防病体检、失业工伤维权、社保理财与常见风险避坑。",
+      "category": "curated-life",
+      "tags": ["开源清单", "生活指南", "知识库/RAG"]
+    },
+    "51.humanize-text": {
+      "fullName": "lynote-ai/humanize-text",
+      "oneLiner": "开源 AI 文本去机械味改写工具，让大模型输出读起来像真人写作",
+      "summary": "检测并重写大模型高频套话、死板排比与翻译腔，输出自然流畅的人类表达风格。",
+      "category": "ai-llm",
+      "tags": ["大模型", "写作润色", "效率工具"]
+    },
+    "52.lieflat-less-ai-tone": {
+      "fullName": "larashero3-dotcom/lieflat-less-ai-tone",
+      "oneLiner": "基于 283 万字实测语料的中文去 AI 味规范与检测提示词仓库",
+      "summary": "推翻传统想当然的「AI 味禁用词清单」，用大规模统计找出真正决定中文人味与机械感的写作特征。",
+      "category": "ai-llm",
+      "tags": ["大模型", "写作润色", "Skill 技能"]
+    },
+    "53.BrowserSkill": {
+      "fullName": "Tencent/BrowserSkill",
+      "oneLiner": "腾讯开源的浏览器技能：让 AI 借用你已登录标签页干活且不抢当前窗口",
+      "summary": "无需重新登录验证码，AI 智能体直接复用本地浏览器登录态在后台静默执行网页自动化任务并自动归还。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "Skill 技能", "浏览器自动化"]
+    },
+    "54.build-your-own-x": {
+      "fullName": "codecrafters-io/build-your-own-x",
+      "oneLiner": "40 万星神级编程教程清单：教你从零手写数据库、Git、Docker 与操作系统",
+      "summary": "通过亲手复现经典底层软件掌握计算机核心原理，涵盖编译器、搜索引擎、神经网络、区块链与游戏引擎。",
+      "category": "curated-life",
+      "tags": ["开源清单", "编程学习", "底层原理"]
+    },
+    "55.ax": {
+      "fullName": "google/ax",
+      "oneLiner": "Google 开源的 AI Agent 运行时编排引擎，被称为智能体界的 Kubernetes",
+      "summary": "Go 编写的高可靠智能体基础设施，统一调度、监控并保障大规模 AI Agent 稳定持续运行。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "Go", "基础设施"]
+    },
+    "56.ifxai": {
+      "fullName": "ifixai-ai/IFixAi",
+      "oneLiner": "AI 智能体体检与诊断工具：32 项自动化排查，2 分钟定位 Agent 故障",
+      "summary": "像做全身体检一样系统检测 Agent 的提示词、工具调用、上下文泄漏与性能瓶颈并输出成绩单。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "调试诊断", "Python"]
+    },
+    "57.hindsight": {
+      "fullName": "vectorize-io/hindsight",
+      "oneLiner": "开源 AI Agent 长期记忆引擎：把对话沉淀为可复用经验，关掉也不失忆",
+      "summary": "为大模型智能体提供跨会话记忆提取、反思与检索能力，让 AI 越用越懂你的习惯与历史上下文。",
+      "category": "ai-llm",
+      "tags": ["AI Agent", "知识库/RAG", "Python"]
+    },
+    "58.aihot": {
+      "fullName": "KKKKhazix/AIHOT",
+      "oneLiner": "开源中文 AI 行业热点聚合与独立打分系统，热度可复算、提示词全公开",
+      "summary": "全自动抓取全球 AI 圈动态并按透明算法归并去重、热度打分，一键自建专属 AI 资讯日报站。",
+      "category": "data-quant",
+      "tags": ["爬虫/数据", "大模型", "TypeScript"]
+    },
+    "59.printfilm": {
+      "fullName": "yi1108/printfilm",
+      "oneLiner": "一句主题自动出成片的 AI 营销短视频引擎，内置 20+ 专业视觉模板",
+      "summary": "输入核心主题即可自动完成脚本拆解、分镜配图、字幕合成与成片渲染的开源短视频生产管线。",
+      "category": "media-design",
+      "tags": ["音视频", "大模型", "Python"]
+    },
+    "59.up": {
+      "fullName": "byoungd/up",
+      "oneLiner": "6 万星双语开源成长书稿：从英语学习方法一路写到 AI 时代自我精进",
+      "summary": "自 2017 年持续迭代至今的经典双语开源书籍，覆盖英语习得、认知升级、高效学习与 AI 时代生存方法论。",
+      "category": "curated-life",
+      "tags": ["开源清单", "英语学习", "电子书"]
+    },
+    "60.last30days": {
+      "fullName": "mvanhorn/last30days-skill",
+      "oneLiner": "一句话横扫十几个平台近 30 天最新讨论的开源情报调研 Agent 技能",
+      "summary": "自动检索 Reddit、X、YouTube、新闻与社区近 30 天一手动态并交叉汇总，让 AI 摆脱过时训练语料。",
+      "category": "data-quant",
+      "tags": ["Skill 技能", "爬虫/数据", "AI Agent", "Python"]
+    },
+    "61.photocraft": {
+      "fullName": "storytold/PhotoCraft",
+      "oneLiner": "纯 Rust 重写的轻量开源图像处理套件，8 天狂揽两万星的本地 PS 替代",
+      "summary": "无需昂贵订阅、启动飞快的纯 Rust 原生修图与图像编辑软件，全部处理在本地离线完成。",
+      "category": "media-design",
+      "tags": ["Rust", "PPT/设计", "桌面应用"]
+    },
+    "63.iphone-use": {
+      "fullName": "zhongerxin/iPhone-use",
+      "oneLiner": "让 AI 直接操控真机 iPhone 的开源智能体：动嘴下任务自动点外卖发动态",
+      "summary": "通过自然语言指令驱动真机 iOS 设备识别屏幕并完成点击、滑动与跨 App 操作流程。",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "移动端", "Python"]
+    },
+    "64.pdfcraft": {
+      "fullName": "storytold/PdfCraft",
+      "oneLiner": "纯 Rust 重写的本地开源 PDF 工作台：免账号免上传，免费替代 Acrobat",
+      "summary": "集阅读、合并拆分、编辑注释与格式转换于一体的高性能原生 PDF 客户端，文件全程不离本机。",
+      "category": "media-design",
+      "tags": ["Rust", "PDF 工具", "桌面应用", "本地部署"]
+    },
+    "65.libretv": {
+      "fullName": "LibreSpark/LibreTV",
+      "oneLiner": "一分钟 Docker 自建多源聚合影视站，同名影片自动合并、失效自动兜底",
+      "category": "media-design",
+      "tags": ["音视频", "本地部署", "Docker"]
+    },
+    "66.rea": {
+      "fullName": "morluto/rea",
+      "oneLiner": "AI 逆向分析框架：无需源码即可本地拆解任意 App 实现逻辑并附完整证据",
+      "category": "security-re",
+      "tags": ["逆向分析", "AI Agent", "TypeScript"]
+    },
+    "67.reverse-skill": {
+      "fullName": "zhaoxuya520/reverse-skill",
+      "oneLiner": "45 套规范化 AI 逆向与渗透技能包，按路由自动选用 jadx / Frida / IDA",
+      "category": "security-re",
+      "tags": ["逆向分析", "Skill 技能", "安全隐私"]
+    },
+    "68.filee": {
+      "fullName": "KnifeLemon/Filee",
+      "oneLiner": "按住 Ctrl 拖拽松手即转格式的离线文件转换器，支持 300+ 格式不上传云端",
+      "category": "system-net",
+      "tags": ["桌面应用", "效率工具", "本地部署"]
+    },
+    "69.dsh": {
+      "fullName": "Ebony-Vinyl/dsh-our-free-model",
+      "oneLiner": "免注册免填 Key 的开源模型接入插件，装完即可调用 DeepSeek 与 Kimi",
+      "category": "ai-llm",
+      "tags": ["大模型", "Claude Code", "效率工具"]
+    },
+    "70.cn-math-taxonomy": {
+      "fullName": "xiaoyang111222/cn-math-taxonomy",
+      "oneLiner": "中小学全学科 4,234 知识点先修图谱开源数据集，顺藤摸瓜精准定位薄弱点",
+      "category": "curated-life",
+      "tags": ["开源清单", "知识库/RAG", "教育学习"]
+    },
+    "71.aerial-tv": {
+      "fullName": "pengchujin/aerial-tv",
+      "oneLiner": "给小米/TCL 等国产电视换上类 tvOS 无广告纯净桌面，开机直达应用",
+      "category": "system-net",
+      "tags": ["移动端", "电视桌面", "无广告"]
+    },
+    "72.ziwei-doushu": {
+      "fullName": "Renhuai123/ziwei-doushu",
+      "oneLiner": "完整开源的紫微斗数排盘引擎与 51.8 万条命盘样本库（含四化与格局算法）",
+      "category": "curated-life",
+      "tags": ["开源清单", "传统文化", "算法引擎"]
+    },
+    "73.ponytail": {
+      "fullName": "DietrichGebert/ponytail",
+      "oneLiner": "约束 AI 编程「先读现有代码再动手」的神级提示词，实测少写 53% 冗余代码",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "Claude Code", "效率工具"]
+    },
+    "74.gpu-unlock": {
+      "fullName": "Zagitta/gpu-unlock",
+      "oneLiner": "开源内核模块：免换卡免改驱动，解锁 RTX 30 系显卡被限速的 BF16 满速算力",
+      "category": "system-net",
+      "tags": ["显卡调优", "大模型", "底层优化"]
+    },
+    "75.linkswift": {
+      "fullName": "hmjz100/LinkSwift",
+      "oneLiner": "支持九大主流网盘的开源直链解析脚本，基于公开 API 获取高速下载地址",
+      "category": "system-net",
+      "tags": ["下载工具", "效率工具", "TypeScript"]
+    },
+    "76.android-ad-cleaner": {
+      "fullName": "rddmwmddr/android-ad-cleaner",
+      "oneLiner": "免 Root 免刷机关闭国产安卓系统广告与推送，操作前自动快照支持一键还原",
+      "category": "system-net",
+      "tags": ["移动端", "无广告", "效率工具"]
+    },
+    "76.word-atlas": {
+      "fullName": "designfuchen/word-atlas",
+      "oneLiner": "词光：为 7,000+ 雅思词汇配手绘插画与遗忘曲线复习的免注册开源背词工具",
+      "category": "curated-life",
+      "tags": ["英语学习", "效率工具", "本地部署"]
+    },
+    "78.open-notebook": {
+      "fullName": "lfnovo/open-notebook",
+      "oneLiner": "NotebookLM 开源自托管替代：接入 20+ 模型，资料带引用问答与四人播客",
+      "category": "ai-llm",
+      "tags": ["知识库/RAG", "本地部署", "大模型", "Python"]
+    },
+    "79.tradingagents": {
+      "fullName": "TauricResearch/TradingAgents",
+      "oneLiner": "多智能体 AI 金融投研框架：基本面/技术/风控分析师辩论后给出交易决策",
+      "category": "data-quant",
+      "tags": ["量化/金融", "AI Agent", "Python"]
+    },
+    "80.cindy": {
+      "fullName": "makecindy/cindy",
+      "oneLiner": "把 Claude Code 与 Codex 装进同一桌面工作台，任务中途无缝切换模型与记忆",
+      "category": "ai-agent",
+      "tags": ["Claude Code", "AI Agent", "桌面应用"]
+    },
+    "81.microduck": {
+      "category": "dev-tools",
+      "tags": ["Rust", "机器人", "强化学习"]
+    },
+    "89.floci": {
+      "category": "dev-tools"
+    },
+    "90.noir": {
+      "category": "security-re"
+    },
+    "91.unslop": {
+      "category": "ai-agent",
+      "tags": ["Claude Code", "Skill 技能", "PPT/设计"]
+    },
+    "92.rea-video": {
+      "category": "media-design",
+      "tags": ["音视频", "AI Agent", "逆向分析"]
+    },
+    "93.vork": {
+      "category": "media-design",
+      "tags": ["3D 可视化", "AI Agent", "音视频"]
+    },
+    "94.json-render": {
+      "category": "dev-tools",
+      "tags": ["TypeScript", "AI Agent", "PPT/设计"]
+    },
+    "95.agent-security": {
+      "category": "security-re",
+      "tags": ["安全隐私", "AI Agent", "本地部署"]
+    },
+    "97.ocarina-recomp": {
+      "category": "security-re",
+      "tags": ["逆向分析", "游戏移植"]
+    },
+    "100.henge": {
+      "category": "system-net",
+      "tags": ["移动端", "虚拟机", "逆向分析"]
+    },
+    "101.orca": {
+      "category": "ai-agent",
+      "tags": ["AI Agent", "多智能体", "效率工具"]
+    },
+    "102.astryx": {
+      "category": "dev-tools",
+      "tags": ["PPT/设计", "TypeScript", "组件库"]
+    },
+    "104.gestaltx": {
+      "category": "system-net",
+      "tags": ["移动端", "系统工具"]
+    },
+    "105.modern-web-guidance": {
+      "category": "dev-tools",
+      "tags": ["Skill 技能", "TypeScript", "前端工程"]
+    },
+    "106.hookshot": {
+      "fullName": "ItsNotRexed/Hookshot",
+      "category": "security-re",
+      "tags": ["逆向分析", "游戏移植"]
+    },
+    "107.claude-cage": {
+      "category": "security-re",
+      "tags": ["Claude Code", "安全隐私", "虚拟机"]
+    },
+    "108.obscura": {
+      "category": "dev-tools",
+      "tags": ["Rust", "AI Agent", "爬虫/数据"]
+    },
+    "112.jiangshan-map": {
+      "fullName": "DeanChensj/jiangshan-map",
+      "oneLiner": "江山时序：公元前 403 年至今中国 18 个朝代疆域交互式动态历史地图",
+      "summary": "拖动时间轴即可直观查看历代王朝版图演变与关键历史节点，让历史课本里的地图真正活起来。",
+      "category": "curated-life",
+      "tags": ["地理空间", "历史学习", "TypeScript"]
+    },
+    "115.artex": {
+      "category": "security-re",
+      "tags": ["安全隐私", "AI Agent", "渗透测试"]
+    },
+    "117.univer": {
+      "fullName": "dream-num/univer",
+      "oneLiner": "可嵌入自有产品与 AI Agent 的开源 Office SDK（表格、文档、公式与协同）",
+      "category": "dev-tools",
+      "tags": ["TypeScript", "协作办公", "效率工具"]
+    },
+    "118.leonida": {
+      "fullName": "huguitocloud/leonida-backup",
+      "oneLiner": "不用模拟器将 Xbox 版 GTA6 静态重编译到 PC 原生运行（社区备份镜像）",
+      "summary": "通过重写主机系统层并将预编译 RDNA2 着色器转译为 SPIR-V 走 Vulkan 原生运行（原仓已下架，此处关联社区研究备份镜像）。",
+      "category": "security-re",
+      "tags": ["逆向分析", "游戏移植", "图形学"]
+    },
+    "119.fast-anything": {
+      "fullName": "EL4CTEO/fast-anything",
+      "oneLiner": "不重写全项目：自动定位最慢 5% 热点函数并交给 AI 转写为高性能 Rust",
+      "category": "dev-tools",
+      "tags": ["Rust", "AI Agent", "性能优化"]
+    },
+    "120.google-qr-sms-helper": {
+      "fullName": "havenicec/google-qr-sms-helper",
+      "oneLiner": "开源 Chrome 插件：把谷歌强制的跨设备扫码验证一键切回六位短信验证码",
+      "category": "system-net",
+      "tags": ["浏览器扩展", "效率工具"]
+    },
+    "121.mobile-agent-testers": {
+      "fullName": "pierridotite/mobile-agent-testers",
+      "oneLiner": "在 GitHub 免费 Runner 上并发跑 20 个 AI 手机模拟器测试员自动测 App",
+      "category": "ai-agent",
+      "tags": ["AI Agent", "移动端", "Claude Code"]
+    },
+    "122.nectarlink": {
+      "fullName": "thtbee/nectarlink",
+      "oneLiner": "局域网端到端加密互联工具：把安卓手机与电脑合成一台，通同步通知短信剪贴板",
+      "category": "system-net",
+      "tags": ["移动端", "本地部署", "效率工具"]
+    },
+    "123.xerj": {
+      "fullName": "xerj-org/xerj",
+      "oneLiner": "单文件本地运行的 AI 专属搜索引擎与 MCP 服务，实时查证且每条回答带引用",
+      "category": "ai-agent",
+      "tags": ["MCP", "AI Agent", "本地部署"]
+    },
+    "124.xnulinux": {
+      "fullName": "AFK-surf/xnulinux",
+      "oneLiner": "把 macOS XNU 内核编成 Linux 可加载模块，无需虚拟机在 arm64 原生跑 Mac",
+      "category": "system-net",
+      "tags": ["Linux", "底层原理", "macOS"]
+    },
+    "125.ghost-downloader-3": {
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "oneLiner": "跨平台开源全能下载器：支持 HTTP/磁力/FTP/M3U8 六种协议与弱网智能分块",
+      "category": "system-net",
+      "tags": ["下载工具", "桌面应用", "Python"]
+    },
+    "126.nospeaker": {
+      "fullName": "os6/nospeaker",
+      "oneLiner": "硬核整活：驱动 MacBook 触控板线性震动马达合成声音，触控板秒变隐形扬声器",
+      "category": "system-net",
+      "tags": ["macOS", "硬件黑客", "音频合成"]
+    },
+    "127.manju-laoli-skill": {
+      "fullName": "lixiaoxiao9888-create/manju-laoli-skill",
+      "oneLiner": "漫剧老李 AIGC 短剧创作全流程技能包：选题、剧本、分镜、提示词与质检一条龙",
+      "category": "media-design",
+      "tags": ["Skill 技能", "音视频", "内容创作"]
+    },
+    "128.mroffice": {
+      "fullName": "XinaTian/MROffice",
+      "oneLiner": "全开源在线办公套件：支持文档、表格、幻灯片与 PDF 四种格式在线编辑",
+      "category": "dev-tools",
+      "tags": ["协作办公", "效率工具", "本地部署"]
+    },
+    "129.autoclip": {
+      "fullName": "zhouxiaoka/autoclip",
+      "oneLiner": "开源版 OpusClip：贴一个链接本地自动剪出短视频、字幕与封面，适配七大平台",
+      "category": "media-design",
+      "tags": ["音视频", "本地部署", "Python"]
+    },
+    "130.ai-agent-book": {
+      "fullName": "bojieli/ai-agent-book",
+      "oneLiner": "《深入理解 AI Agent》全书正文、高清配图与 109 个可运行实验代码全部开源",
+      "category": "curated-life",
+      "tags": ["开源清单", "AI Agent", "电子书"]
+    },
+    "131.crossdesk": {
+      "fullName": "kunkundi/crossdesk",
+      "oneLiner": "轻量跨平台开源远程桌面：浏览器直连秒控电脑，手机与终端开箱即用",
+      "category": "system-net",
+      "tags": ["远程控制", "桌面应用", "本地部署"]
+    },
+    "132.minimind": {
+      "fullName": "jingyaogong/minimind",
+      "oneLiner": "2 小时、3 块钱从零训练一个 64M 参数中文小语言模型，全链路源码开源",
+      "category": "ai-llm",
+      "tags": ["大模型", "Python", "模型微调"]
+    },
+    "133.claude-bughunter": {
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "oneLiner": "给 Claude Code 装备的漏洞挖掘技能包：内置 83 个安全技能与 681 份真实漏洞模式",
+      "category": "security-re",
+      "tags": ["Claude Code", "Skill 技能", "安全隐私"]
+    },
+    "134.safe-anything": {
+      "fullName": "erkamyaman/safe-anything",
+      "oneLiner": "纯 Rust 一条命令扫完 XSS、注入、泄露密钥与依赖 CVE 的轻量安全扫描器",
+      "category": "security-re",
+      "tags": ["Rust", "安全隐私", "CLI 终端"]
+    },
+    "135.app-store-compliance": {
+      "fullName": "mjmirza/app-store-compliance",
+      "oneLiner": "App Store 与 Google Play 审核驳回红线开源自查清单，上架前一键排雷",
+      "category": "dev-tools",
+      "tags": ["移动端", "开源清单", "效率工具"]
+    },
+    "136.cobalt": {
+      "fullName": "imputnet/cobalt",
+      "oneLiner": "无广告、无追踪、无付费墙的纯净开源全网音视频与图片下载工具",
+      "category": "media-design",
+      "tags": ["下载工具", "音视频", "效率工具"]
+    },
+    "137.zapret": {
+      "fullName": "bol-van/zapret",
+      "oneLiner": "跨平台开源 DPI 深度包检测流量绕过工具，轻量底层网络优化方案",
+      "category": "system-net",
+      "tags": ["网络工具", "CLI 终端", "安全隐私"]
+    },
+    "138.wallstreet-explainer": {
+      "fullName": "HeyChengC/wallstreet-explainer",
+      "oneLiner": "让 AI 制作华尔街风格财经解读短片的开源全流程技能包（配音、动效与混音）",
+      "category": "media-design",
+      "tags": ["Skill 技能", "音视频", "量化/金融"]
+    },
+    "139.clouds-against-humanity": {
+      "fullName": "ChiefGyk3D/Clouds-Against-Humanity",
+      "oneLiner": "用 OpenTofu + Twingate 从零搭建低成本零信任云安全实验环境的开源教程",
+      "category": "security-re",
+      "tags": ["安全隐私", "云计算", "开源清单"]
+    },
+    "142.tailremote": {
+      "oneLiner": "0.5MB 开源远程控制：电脑运行后直接用浏览器连入，支持 Tailscale",
+      "category": "system-net",
+      "tags": ["远程控制", "效率工具", "本地部署"]
+    },
+    "143.argus": {
+      "oneLiner": "原生重写的高颜值 Windows 任务管理器，0.7 秒冷启动带 30 天性能回溯",
+      "category": "system-net",
+      "tags": ["桌面应用", "Windows", "运维监控"]
+    },
+    "144.rustyfiles": {
+      "oneLiner": "Rust 开源双栏文件管理器：0.1 秒打开 10 万文件，替代卡顿资源管理器",
+      "category": "system-net",
+      "tags": ["Rust", "桌面应用", "效率工具"]
+    },
+    "145.luna-translator": {
+      "oneLiner": "开源免费实时语音同传工具：手机电脑双语字幕加语音播报，告别高价会员",
+      "category": "media-design",
+      "tags": ["音视频", "翻译", "大模型"]
+    },
+    "146.context-mode": {
+      "oneLiner": "本地开源上下文压缩插件：过滤冗余日志与网页废话，AI 编程实测省 99% 额度",
+      "category": "ai-agent",
+      "tags": ["Claude Code", "MCP", "本地部署", "效率工具"]
+    },
+    "147.rscode": {
+      "oneLiner": "Rust + GPUI 原生重写 VS Code：内存直降 80%，2 万文件工程 1.9 秒打开",
+      "category": "dev-tools",
+      "tags": ["Rust", "编辑器", "效率工具"]
+    }
+  }
+}
