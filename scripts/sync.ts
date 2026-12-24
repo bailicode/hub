@@ -14,6 +14,7 @@ import {
 import { scanShortsDirectory } from './lib/scanner'
 import { inferCategory, normalizeTags, trimOneLiner } from './lib/classifier'
 import { fetchRepoMeta, searchBestGithubRepo, type GithubRepoMeta } from './lib/github-enrich'
+import { buildValidationHints, writeCatalogValidated } from './lib/catalog-writer'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
@@ -135,26 +136,29 @@ async function main(): Promise<void> {
     }
 
     const canonicalFullName = ghMeta?.fullName ?? fullName
+    const repoChanged = Boolean(prev && prev.fullName.toLowerCase() !== canonicalFullName.toLowerCase())
+    const safePrev = repoChanged ? undefined : prev
     const githubUrl = ov?.githubUrl ?? `https://github.com/${canonicalFullName}`
-    const name = ov?.name ?? ghMeta?.name ?? prev?.name ?? folder.slug
+    const name = ov?.name ?? ghMeta?.name ?? safePrev?.name ?? folder.slug
     const rawOneLiner =
       ov?.oneLiner ??
+      (folder.title && folder.title.length >= 8 ? folder.title : undefined) ??
       (folder.description && folder.description.length >= 10 ? folder.description : undefined) ??
       (folder.shortTitle && folder.shortTitle.length >= 8 ? folder.shortTitle : undefined) ??
-      prev?.oneLiner ??
+      safePrev?.oneLiner ??
       (ghMeta?.description ? `开源项目 ${name}：${ghMeta.description}` : `${name} 开源项目`)
     const oneLiner = trimOneLiner(rawOneLiner, 58)
     const summary =
       ov?.summary ??
       folder.description ??
       folder.scriptExcerpt ??
-      prev?.summary ??
+      safePrev?.summary ??
       ghMeta?.description ??
       oneLiner
 
     const category =
       ov?.category ??
-      prev?.category ??
+      safePrev?.category ??
       inferCategory(
         {
           slug: folder.slug,
@@ -162,7 +166,7 @@ async function main(): Promise<void> {
           oneLiner,
           summary,
           githubDescription: ghMeta?.description,
-          language: ghMeta?.language ?? prev?.language,
+          language: ghMeta?.language ?? safePrev?.language,
           topics: ghMeta?.topics,
           rawTags: folder.rawTags,
         },
@@ -175,7 +179,7 @@ async function main(): Promise<void> {
         {
           rawTags: folder.rawTags,
           topics: ghMeta?.topics,
-          language: ghMeta?.language ?? prev?.language,
+          language: ghMeta?.language ?? safePrev?.language,
           oneLiner: `${oneLiner} ${summary}`,
           category,
           slug: folder.slug,
@@ -192,19 +196,19 @@ async function main(): Promise<void> {
       name,
       fullName: canonicalFullName,
       githubUrl,
-      homepage: ov?.homepage ?? ghMeta?.homepage ?? prev?.homepage,
+      homepage: ov?.homepage ?? ghMeta?.homepage ?? safePrev?.homepage,
       oneLiner,
       summary: summary.slice(0, 260),
-      shortTitle: ov?.shortTitle ?? folder.shortTitle ?? prev?.shortTitle,
+      shortTitle: ov?.shortTitle ?? folder.shortTitle ?? safePrev?.shortTitle,
       category,
       tags,
-      language: ghMeta?.language ?? prev?.language ?? null,
-      stars: ghMeta?.stars ?? prev?.stars ?? 0,
-      forks: ghMeta?.forks ?? prev?.forks ?? 0,
-      license: ghMeta?.license ?? prev?.license ?? null,
-      pushedAt: ghMeta?.pushedAt ?? prev?.pushedAt ?? null,
-      archived: ghMeta?.archived ?? prev?.archived ?? false,
-      pinned: ov?.pinned ?? prev?.pinned,
+      language: ghMeta?.language ?? safePrev?.language ?? null,
+      stars: ghMeta?.stars ?? safePrev?.stars ?? 0,
+      forks: ghMeta?.forks ?? safePrev?.forks ?? 0,
+      license: ghMeta?.license ?? safePrev?.license ?? null,
+      pushedAt: ghMeta?.pushedAt ?? safePrev?.pushedAt ?? null,
+      archived: ghMeta?.archived ?? safePrev?.archived ?? false,
+      pinned: ov?.pinned ?? safePrev?.pinned,
       resolution,
     }
   })
@@ -229,24 +233,30 @@ async function main(): Promise<void> {
     console.warn(`WARN: ${unresolved.length} folder(s) could not resolve a GitHub repo:`, unresolved)
   }
 
+  const allowedCategories = new Set(taxonomy.categories.map((c) => c.slug))
+
   if (opts.dryRun) {
+    const dryValidation = validateCatalog(catalog, allowedCategories, ignoredSet)
+    if (!dryValidation.valid) {
+      console.error(`FAIL: [dry-run] Catalog validation failed with ${dryValidation.errors.length} error(s):`)
+      for (const err of dryValidation.errors.slice(0, 30)) console.error(`  - ${err}`)
+      for (const hint of buildValidationHints(dryValidation.errors)) console.error(hint)
+      process.exit(1)
+    }
     console.log(`[dry-run] Would write ${repos.length} repos (new: ${newEntries.length})`)
     return
   }
 
-  fs.mkdirSync(path.dirname(outputPath), { recursive: true })
-  fs.writeFileSync(outputPath, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8')
-  console.log(`Wrote ${repos.length} repos to public/data/repos.json (new: ${newEntries.length})`)
-
-  const validation = validateCatalog(
-    catalog,
-    new Set(taxonomy.categories.map((c) => c.slug)),
-    ignoredSet,
-  )
+  const validation = writeCatalogValidated(outputPath, catalog, allowedCategories, ignoredSet)
   if (!validation.valid) {
-    console.warn(`Validation notes (${validation.errors.length}):`)
-    for (const err of validation.errors.slice(0, 15)) console.warn(`  - ${err}`)
+    console.error(`FAIL: Catalog validation failed with ${validation.errors.length} error(s):`)
+    for (const err of validation.errors.slice(0, 30)) console.error(`  - ${err}`)
+    for (const hint of buildValidationHints(validation.errors)) console.error(hint)
+    console.error('Aborted: public/data/repos.json was NOT modified.')
+    process.exit(1)
   }
+
+  console.log(`Wrote ${repos.length} repos to public/data/repos.json (new: ${newEntries.length})`)
 }
 
 main().catch((err) => {

@@ -26,6 +26,13 @@
     },
     "141.liang-jiecai-donation": {
       "reason": "GoFundMe 公开筹款资讯视频，非 GitHub 仓库"
+    },
+    "156.humanoit": {
+      "reason": "与 157.humanoit 重复收录同一仓库 azakhary/humanoit，保留期号更新的 157.humanoit",
+      "duplicateOf": "157.humanoit"
+    },
+    "158.prompt-5tips": {
+      "reason": "AI 提示词 5 个技巧分享视频，非单一 GitHub 仓库"
     }
   }
 }

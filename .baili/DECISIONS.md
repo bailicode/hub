@@ -19,3 +19,16 @@
   - `.github/workflows/static.yml` & `scripts/check.ps1`：GitHub Pages 默认构建后强校验 `dist/index.html` 含 `"/hub/assets/` 且不含 `/github/assets/`。
   - `.github/workflows/deploy-cloudflare.yml` & `scripts/deploy-cf.ps1`：升级为同时拦截 `/(hub|github)/assets/` 子路径泄漏。
 - **验证结果**：`CF_PAGES=1` 构建输出 `"/assets/`；`.\scripts\check.ps1` 6 步全绿（142 仓库校验通过、0 error 0 warning、4 文件 17 测试全过、默认构建输出 `"/hub/assets/`）；`pnpm install --frozen-lockfile` 通过。
+
+### [2026-12-24] 永久护栏：拦截 `sync.ts` 脏数据写盘并适配新版 `*_发布文稿.md` 解析
+- **根因**：
+  1. `E:\剪辑\shorts` 同时存在 `156.humanoit` 与 `157.humanoit`（均指向 `azakhary/humanoit`），触发 `validateCatalog()` 重复仓库报错，导致前端加载中断；同批 `158.prompt-5tips` 为非仓库技巧视频。
+  2. `scripts/sync.ts` 先写盘 `public/data/repos.json` 后校验，且校验失败仅 `console.warn` 仍退出 `0`，导致脏数据覆盖本地有效快照。
+  3. `scripts/lib/scanner.ts` 未识别新版 `*_发布文稿.md` 模板（`# 发布文稿 · owner/repo` + `## 1. 标题 / ## 2. 短标题 / ## 3. 简介 / ## 4. 标签`）及无协议前缀 `github.com/owner/repo`，导致 `154.horizon` 误搜索匹配为 `Thysrael/Horizon`、`148–159` 丢失中文文案。
+- **改动范围**：`config/ignore.json`、`scripts/lib/scanner.ts`、`scripts/lib/catalog-writer.ts`（新增）、`scripts/sync.ts`、`tests/scanner.test.ts`、`tests/sync-guardrail.test.ts`（新增）、`public/data/repos.json`（重建同步）。
+- **新增护栏**：
+  - `scripts/lib/catalog-writer.ts`：`writeCatalogValidated()` 先执行 `validateCatalog()`，不通过则直接返回错误、不碰目标文件；`buildValidationHints()` 在重复仓库时输出 `config/ignore.json` / `config/overrides.json` 修复提示。
+  - `scripts/sync.ts`：写盘前与 `--dry-run` 均强制校验，失败即报错并 `process.exit(1)`；仓库 `fullName` 变更时重置 `safePrev`，杜绝旧仓库元数据残留。
+  - `scripts/lib/scanner.ts`：保持严格只读，新增 `*_发布文稿.md` 高优先级解析、无协议 `github.com/owner/repo` 匹配及 GitHub 保留路径过滤（`RESERVED_GITHUB_OWNERS`）。
+  - `tests/sync-guardrail.test.ts` & `tests/scanner.test.ts`：新增 4 项防回归单测（重复仓库拒写盘保原文、合法快照可写盘、`*_发布文稿.md` 解析与排序优先级、裸链接及保留路径过滤）。
+- **验证结果**：`pnpm sync` 无警告产出 152 仓库（较 `HEAD` 既有 142 条零回归）；`.\scripts\check.ps1` 6 步全绿（5 文件 21 测试全过、0 error 0 warning）；`http://localhost:5174/` 浏览器实测无报错并截图核验 `#159`、`#157`（无 `#156`）与 `#154 horizon-rust/horizon`。
