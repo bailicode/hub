@@ -87,7 +87,7 @@ pnpm run preview          # 本地预览 GitHub Pages 构建（/hub/）
 
 ### Cloudflare Pages 自动部署 Secrets
 
-`.github/workflows/deploy-cloudflare.yml` 会在推送 `main`、手动触发或每周自动刷新 Star 后构建根路径版本（`CF_PAGES=1`）并部署至项目 `baili-github`。请在仓库 `Settings -> Secrets and variables -> Actions` 中配置：
+`.github/workflows/deploy-cloudflare.yml` 会在推送 `main`、手动触发或每周自动刷新 Star 后构建根路径版本（`CF_PAGES=1`）并部署至项目 `baili-hub`。请在仓库 `Settings -> Secrets and variables -> Actions` 中配置：
 
 - `CLOUDFLARE_API_TOKEN`（需包含 `Cloudflare Pages: Edit` 权限）
 - `CLOUDFLARE_ACCOUNT_ID`（Cloudflare 控制台右侧 Account ID）

@@ -32,3 +32,8 @@
   - `scripts/lib/scanner.ts`：保持严格只读，新增 `*_发布文稿.md` 高优先级解析、无协议 `github.com/owner/repo` 匹配及 GitHub 保留路径过滤（`RESERVED_GITHUB_OWNERS`）。
   - `tests/sync-guardrail.test.ts` & `tests/scanner.test.ts`：新增 4 项防回归单测（重复仓库拒写盘保原文、合法快照可写盘、`*_发布文稿.md` 解析与排序优先级、裸链接及保留路径过滤）。
 - **验证结果**：`pnpm sync` 无警告产出 152 仓库（较 `HEAD` 既有 142 条零回归）；`.\scripts\check.ps1` 6 步全绿（5 文件 21 测试全过、0 error 0 warning）；`http://localhost:5174/` 浏览器实测无报错并截图核验 `#159`、`#157`（无 `#156`）与 `#154 horizon-rust/horizon`。
+
+### [2026-12-24] 变更：Cloudflare Pages 项目迁移至 `baili-hub`
+- **原因**：原 Cloudflare Pages 项目 `baili-github` 在当前账号及 GitHub Actions 部署中均报不存在（run `51537720879` 失败）。
+- **改动范围**：新建 Cloudflare Pages 项目 `baili-hub`（`https://baili-hub.pages.dev/`，生产分支 `main`）；同步更新 `scripts/deploy-cf.ps1`、`.github/workflows/deploy-cloudflare.yml`、`tests/brand-assets.test.ts`（新增本地脚本项目名一致性断言）、`README.md` 与 `.baili/MAP.md`（保留 `scripts/lib/github-enrich.ts` 的 `User-Agent` 字符串不动）。
+- **验证结果**：`.\scripts\deploy-cf.ps1` 4 步全绿，成功部署至 `https://958964f1.baili-hub.pages.dev`（生产域 `https://baili-hub.pages.dev/`）；`.\scripts\check.ps1` 6 步门禁全绿。

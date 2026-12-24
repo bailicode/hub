@@ -68,7 +68,7 @@
 1. **【已修复】仓库迁移路径错配（`yezihack/github` → `bailicode/hub`）**：
    - 已统一 `vite.config.ts`（生产及 `vite preview` 默认 `'/hub/'`）、`src/App.vue`、`README.md`、`package.json`、`index.html` canonical 指向 `bailicode/hub` 与 `https://bailicode.github.io/hub/`。
    - 已在 `static.yml` / `scripts/check.ps1` 固化 `"/hub/assets/` 强校验，并在 `deploy-cloudflare.yml` / `scripts/deploy-cf.ps1` 升级为 `/(hub|github)/assets/` 子路径泄漏拦截，`tests/brand-assets.test.ts` 已补齐回归断言。
-   - 刻意保留：`yezihack.github.io` 个人博客/主页链接及 Cloudflare Pages 云端项目名 `baili-github`。
+   - 刻意保留：`yezihack.github.io` 个人博客/主页链接；Cloudflare Pages 项目已于 `2026-12-24` 迁至 `baili-hub`。
 2. **Git 未做首次提交**：当前 `main` 分支 0 次提交（全仓文件均未跟踪）；`node_modules/` 已安装并通过门禁。
 3. **强制机械红线（改错会直接拦断 `check.ps1`）**：
    - `.vue` 文件禁止直接调用 `fetch()`（ESLint + `check.ps1` 双拦截），必须走 `src/data/repoClient.ts`。

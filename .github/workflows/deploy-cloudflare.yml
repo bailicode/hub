@@ -79,4 +79,4 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
           packageManager: pnpm
-          command: pages deploy dist --project-name=baili-github --branch=main
+          command: pages deploy dist --project-name=baili-hub --branch=main

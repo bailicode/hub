@@ -1,5 +1,5 @@
 param(
-    [string]$ProjectName = "baili-github",
+    [string]$ProjectName = "baili-hub",
     [string]$Branch = "main"
 )
 

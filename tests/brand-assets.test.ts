@@ -128,9 +128,12 @@ describe('brand assets and site links guardrails', () => {
     expect(cfWorkflow).toContain('CF_PAGES: "1"')
     expect(cfWorkflow).toContain('VITE_BASE_PATH: "/"')
     expect(cfWorkflow).toContain('cloudflare/wrangler-action@v4')
-    expect(cfWorkflow).toContain('pages deploy dist --project-name=baili-github')
+    expect(cfWorkflow).toContain('pages deploy dist --project-name=baili-hub')
     expect(cfWorkflow).toContain('secrets.CLOUDFLARE_API_TOKEN')
     expect(cfWorkflow).toContain('secrets.CLOUDFLARE_ACCOUNT_ID')
+
+    const deployCfPs1 = fs.readFileSync(path.join(ROOT, 'scripts/deploy-cf.ps1'), 'utf8')
+    expect(deployCfPs1).toContain('[string]$ProjectName = "baili-hub"')
 
     const refreshWorkflow = fs.readFileSync(path.join(ROOT, '.github/workflows/refresh-stars.yml'), 'utf8')
     expect(refreshWorkflow).toContain('uses: ./.github/workflows/deploy-cloudflare.yml')
