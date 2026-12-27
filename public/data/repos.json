@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T08:08:57.030Z",
+  "generatedAt": "2026-12-27T22:20:50.621Z",
   "sourceName": "百里觅码 · 开源仓库精选",
   "totalCount": 152,
   "categories": [
@@ -83,10 +83,10 @@
         "TypeScript"
       ],
       "language": "Go",
-      "stars": 52,
-      "forks": 12,
+      "stars": 62,
+      "forks": 13,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-23T07:04:57Z",
+      "pushedAt": "2026-12-26T05:09:05Z",
       "archived": false,
       "resolution": "local"
     },
@@ -108,10 +108,10 @@
         "TypeScript"
       ],
       "language": "JavaScript",
-      "stars": 7343,
-      "forks": 1078,
+      "stars": 8242,
+      "forks": 1210,
       "license": "MIT",
-      "pushedAt": "2026-12-23T13:00:55Z",
+      "pushedAt": "2026-12-27T13:26:46Z",
       "archived": false,
       "resolution": "local"
     },
@@ -136,10 +136,10 @@
         "GitHub宝藏"
       ],
       "language": "HTML",
-      "stars": 5945,
-      "forks": 935,
+      "stars": 7098,
+      "forks": 1114,
       "license": "MIT",
-      "pushedAt": "2026-12-24T02:51:44Z",
+      "pushedAt": "2026-12-26T13:19:01Z",
       "archived": false,
       "resolution": "local"
     },
@@ -164,10 +164,10 @@
         "我的世界"
       ],
       "language": "Rust",
-      "stars": 15987,
-      "forks": 2659,
+      "stars": 16205,
+      "forks": 2722,
       "license": "LGPL-3.0",
-      "pushedAt": "2026-12-24T08:08:29Z",
+      "pushedAt": "2026-12-27T22:19:47Z",
       "archived": false,
       "resolution": "local"
     },
@@ -191,10 +191,10 @@
         "GitHub宝藏"
       ],
       "language": "Rust",
-      "stars": 37087,
-      "forks": 2848,
+      "stars": 40318,
+      "forks": 3106,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-24T04:58:10Z",
+      "pushedAt": "2026-12-27T08:44:04Z",
       "archived": false,
       "resolution": "local"
     },
@@ -218,10 +218,10 @@
         "大模型"
       ],
       "language": "Dart",
-      "stars": 73612,
-      "forks": 2965,
+      "stars": 81713,
+      "forks": 3401,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-23T10:25:20Z",
+      "pushedAt": "2026-12-27T16:51:08Z",
       "archived": false,
       "resolution": "local"
     },
@@ -245,10 +245,10 @@
         "MCP"
       ],
       "language": "Python",
-      "stars": 42013,
-      "forks": 7024,
+      "stars": 45354,
+      "forks": 7468,
       "license": "MIT",
-      "pushedAt": "2026-12-23T22:29:55Z",
+      "pushedAt": "2026-12-27T11:16:54Z",
       "archived": false,
       "resolution": "github-search"
     },
@@ -272,12 +272,13 @@
         "音视频"
       ],
       "language": "C++",
-      "stars": 2280,
+      "stars": 2308,
       "forks": 145,
       "license": null,
-      "pushedAt": "2026-12-23T04:07:54Z",
+      "pushedAt": "2026-12-27T14:00:53Z",
       "archived": false,
-      "resolution": "local"
+      "resolution": "local",
+      "homepage": "https://inginnng.github.io/EditHere/"
     },
     {
       "id": "149.ace-music-v1-flash",
@@ -299,11 +300,11 @@
         "大模型",
         "效率工具"
       ],
-      "language": "Python",
-      "stars": 7909,
-      "forks": 384,
+      "language": "JavaScript",
+      "stars": 8352,
+      "forks": 444,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-24T02:12:27Z",
+      "pushedAt": "2026-12-27T15:47:11Z",
       "archived": false,
       "resolution": "local"
     },
@@ -329,10 +330,10 @@
         "TypeScript"
       ],
       "language": "TypeScript",
-      "stars": 113091,
-      "forks": 10654,
+      "stars": 114993,
+      "forks": 11021,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-24T08:06:02Z",
+      "pushedAt": "2026-12-27T17:30:49Z",
       "archived": false,
       "resolution": "local"
     },
@@ -356,10 +357,10 @@
         "效率工具"
       ],
       "language": "Rust",
-      "stars": 14177,
-      "forks": 851,
+      "stars": 16507,
+      "forks": 1074,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T22:00:50Z",
+      "pushedAt": "2026-12-26T16:57:52Z",
       "archived": false,
       "resolution": "local"
     },
@@ -384,10 +385,10 @@
         "效率工具"
       ],
       "language": "JavaScript",
-      "stars": 43236,
-      "forks": 2847,
+      "stars": 44851,
+      "forks": 2957,
       "license": null,
-      "pushedAt": "2026-12-21T00:48:07Z",
+      "pushedAt": "2026-12-27T16:00:21Z",
       "archived": false,
       "resolution": "local"
     },
@@ -411,10 +412,10 @@
         "大模型"
       ],
       "language": "TypeScript",
-      "stars": 8675,
-      "forks": 142,
+      "stars": 8655,
+      "forks": 168,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T13:56:38Z",
+      "pushedAt": "2026-12-27T18:38:09Z",
       "archived": false,
       "resolution": "local"
     },
@@ -438,10 +439,10 @@
         "效率工具"
       ],
       "language": "Rust",
-      "stars": 16821,
-      "forks": 992,
+      "stars": 24389,
+      "forks": 1462,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:43:26Z",
+      "pushedAt": "2026-12-27T22:10:31Z",
       "archived": false,
       "resolution": "local"
     },
@@ -465,10 +466,10 @@
         "运维监控"
       ],
       "language": "Rust",
-      "stars": 29155,
-      "forks": 968,
+      "stars": 39865,
+      "forks": 1294,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-21T00:13:17Z",
+      "pushedAt": "2026-12-27T17:32:23Z",
       "archived": false,
       "resolution": "local"
     },
@@ -492,10 +493,10 @@
         "本地部署"
       ],
       "language": "C",
-      "stars": 12367,
-      "forks": 1050,
+      "stars": 18353,
+      "forks": 1534,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-19T14:05:45Z",
+      "pushedAt": "2026-12-26T20:52:21Z",
       "archived": false,
       "resolution": "local"
     },
@@ -518,10 +519,10 @@
         "开源清单"
       ],
       "language": "Python",
-      "stars": 5710,
-      "forks": 388,
+      "stars": 6103,
+      "forks": 419,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-21T00:48:01Z",
+      "pushedAt": "2026-12-27T21:24:22Z",
       "archived": false,
       "resolution": "override"
     },
@@ -544,8 +545,8 @@
         "量化/金融"
       ],
       "language": "JavaScript",
-      "stars": 1591,
-      "forks": 251,
+      "stars": 1618,
+      "forks": 253,
       "license": null,
       "pushedAt": "2026-12-12T14:24:23Z",
       "archived": false,
@@ -570,8 +571,8 @@
         "安全隐私"
       ],
       "language": "C",
-      "stars": 17864,
-      "forks": 1338,
+      "stars": 17901,
+      "forks": 1340,
       "license": null,
       "pushedAt": "2026-12-06T15:16:31Z",
       "archived": false,
@@ -597,8 +598,8 @@
         "效率工具"
       ],
       "language": "Svelte",
-      "stars": 48081,
-      "forks": 4350,
+      "stars": 48352,
+      "forks": 4376,
       "license": "AGPL-3.0",
       "pushedAt": "2026-04-06T11:59:56Z",
       "archived": false,
@@ -624,10 +625,10 @@
         "效率工具"
       ],
       "language": "Shell",
-      "stars": 12177,
-      "forks": 889,
+      "stars": 12357,
+      "forks": 792,
       "license": null,
-      "pushedAt": "2026-12-05T11:51:35Z",
+      "pushedAt": "2026-12-26T10:13:09Z",
       "archived": false,
       "resolution": "override"
     },
@@ -650,10 +651,10 @@
         "CLI 终端"
       ],
       "language": "Rust",
-      "stars": 1332,
-      "forks": 183,
+      "stars": 1380,
+      "forks": 188,
       "license": "MIT",
-      "pushedAt": "2026-12-20T09:23:54Z",
+      "pushedAt": "2026-12-27T19:26:52Z",
       "archived": false,
       "resolution": "override"
     },
@@ -677,10 +678,10 @@
         "安全隐私"
       ],
       "language": "Python",
-      "stars": 39946,
-      "forks": 3669,
+      "stars": 41187,
+      "forks": 3557,
       "license": "MIT",
-      "pushedAt": "2026-12-20T22:32:55Z",
+      "pushedAt": "2026-12-27T04:28:24Z",
       "archived": false,
       "resolution": "override"
     },
@@ -704,8 +705,8 @@
         "模型微调"
       ],
       "language": "Python",
-      "stars": 77603,
-      "forks": 10086,
+      "stars": 77945,
+      "forks": 10027,
       "license": "Apache-2.0",
       "pushedAt": "2026-12-17T13:10:40Z",
       "archived": false,
@@ -731,10 +732,10 @@
         "本地部署"
       ],
       "language": "C++",
-      "stars": 14521,
-      "forks": 1573,
+      "stars": 14986,
+      "forks": 1630,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-21T00:28:06Z",
+      "pushedAt": "2026-12-27T21:08:25Z",
       "archived": false,
       "resolution": "override"
     },
@@ -757,8 +758,8 @@
         "电子书"
       ],
       "language": "Python",
-      "stars": 61831,
-      "forks": 7308,
+      "stars": 62359,
+      "forks": 7389,
       "license": "Apache-2.0",
       "pushedAt": "2026-12-16T04:07:42Z",
       "archived": false,
@@ -784,10 +785,10 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 24702,
-      "forks": 3153,
+      "stars": 25410,
+      "forks": 3117,
       "license": "MIT",
-      "pushedAt": "2026-12-20T11:59:31Z",
+      "pushedAt": "2026-12-27T03:38:25Z",
       "archived": false,
       "resolution": "override"
     },
@@ -811,10 +812,10 @@
         "本地部署"
       ],
       "language": "TypeScript",
-      "stars": 4404,
-      "forks": 207,
+      "stars": 4527,
+      "forks": 160,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-20T16:27:28Z",
+      "pushedAt": "2026-12-23T07:53:21Z",
       "archived": false,
       "resolution": "override"
     },
@@ -837,10 +838,10 @@
         "内容创作"
       ],
       "language": "Python",
-      "stars": 4009,
-      "forks": 503,
+      "stars": 4222,
+      "forks": 527,
       "license": "MIT",
-      "pushedAt": "2026-12-14T12:55:54Z",
+      "pushedAt": "2026-12-26T12:22:35Z",
       "archived": false,
       "resolution": "override"
     },
@@ -864,7 +865,7 @@
         "音频合成"
       ],
       "language": "Swift",
-      "stars": 2559,
+      "stars": 2581,
       "forks": 158,
       "license": "MIT",
       "pushedAt": "2026-11-24T02:43:05Z",
@@ -891,10 +892,10 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 26026,
-      "forks": 1690,
+      "stars": 26459,
+      "forks": 1607,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-14T04:20:21Z",
+      "pushedAt": "2026-12-27T15:36:56Z",
       "archived": false,
       "resolution": "override"
     },
@@ -917,10 +918,10 @@
         "macOS"
       ],
       "language": "C",
-      "stars": 6732,
-      "forks": 410,
+      "stars": 6975,
+      "forks": 433,
       "license": null,
-      "pushedAt": "2026-12-17T15:24:44Z",
+      "pushedAt": "2026-12-27T15:10:29Z",
       "archived": false,
       "resolution": "override"
     },
@@ -944,10 +945,10 @@
         "本地部署"
       ],
       "language": "Rust",
-      "stars": 27909,
-      "forks": 1357,
+      "stars": 28034,
+      "forks": 1352,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-21T00:28:53Z",
+      "pushedAt": "2026-12-27T20:30:40Z",
       "archived": false,
       "resolution": "override"
     },
@@ -971,10 +972,10 @@
         "效率工具"
       ],
       "language": "Rust",
-      "stars": 10403,
-      "forks": 817,
-      "license": null,
-      "pushedAt": "2026-12-21T00:42:22Z",
+      "stars": 11066,
+      "forks": 855,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-27T21:56:31Z",
       "archived": false,
       "resolution": "override"
     },
@@ -998,10 +999,10 @@
         "Claude Code"
       ],
       "language": "Python",
-      "stars": 5093,
-      "forks": 625,
+      "stars": 5493,
+      "forks": 665,
       "license": "MIT",
-      "pushedAt": "2026-12-20T03:05:04Z",
+      "pushedAt": "2026-12-25T18:05:15Z",
       "archived": false,
       "resolution": "override"
     },
@@ -1023,8 +1024,8 @@
         "效率工具"
       ],
       "language": "JavaScript",
-      "stars": 11828,
-      "forks": 1615,
+      "stars": 12026,
+      "forks": 1634,
       "license": "MIT",
       "pushedAt": "2026-10-28T15:43:15Z",
       "archived": false,
@@ -1050,10 +1051,10 @@
         "性能优化"
       ],
       "language": "Rust",
-      "stars": 8068,
-      "forks": 645,
+      "stars": 8353,
+      "forks": 671,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-21T00:30:13Z",
+      "pushedAt": "2026-12-24T12:33:42Z",
       "archived": false,
       "resolution": "override"
     },
@@ -1103,10 +1104,10 @@
         "效率工具"
       ],
       "language": "TypeScript",
-      "stars": 32700,
-      "forks": 2856,
+      "stars": 32788,
+      "forks": 2841,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-19T10:59:49Z",
+      "pushedAt": "2026-12-26T15:00:37Z",
       "archived": false,
       "resolution": "override"
     },
@@ -1129,10 +1130,10 @@
         "渗透测试"
       ],
       "language": "Go",
-      "stars": 47718,
-      "forks": 17209,
+      "stars": 54964,
+      "forks": 19682,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-20T21:23:20Z",
+      "pushedAt": "2026-12-27T22:13:31Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1156,10 +1157,10 @@
         "大模型"
       ],
       "language": "Python",
-      "stars": 6933,
-      "forks": 622,
+      "stars": 7852,
+      "forks": 670,
       "license": "MIT",
-      "pushedAt": "2026-12-16T15:04:16Z",
+      "pushedAt": "2026-12-26T20:33:30Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1183,10 +1184,10 @@
         "TypeScript"
       ],
       "language": "JavaScript",
-      "stars": 11019,
-      "forks": 1326,
+      "stars": 11265,
+      "forks": 1340,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-20T19:43:41Z",
+      "pushedAt": "2026-12-27T09:43:34Z",
       "archived": false,
       "resolution": "override"
     },
@@ -1211,10 +1212,10 @@
         "股票分析"
       ],
       "language": "Python",
-      "stars": 77742,
-      "forks": 60207,
+      "stars": 78876,
+      "forks": 60437,
       "license": "MIT",
-      "pushedAt": "2026-12-20T20:35:37Z",
+      "pushedAt": "2026-12-27T13:33:50Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1239,10 +1240,10 @@
         "测试"
       ],
       "language": "Rust",
-      "stars": 11086,
-      "forks": 630,
+      "stars": 11154,
+      "forks": 639,
       "license": "CC0-1.0",
-      "pushedAt": "2026-12-20T23:19:06Z",
+      "pushedAt": "2026-12-27T21:09:55Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1267,10 +1268,10 @@
         "信息检索"
       ],
       "language": "Python",
-      "stars": 123666,
-      "forks": 14025,
+      "stars": 124462,
+      "forks": 14038,
       "license": "MIT",
-      "pushedAt": "2026-12-20T10:45:22Z",
+      "pushedAt": "2026-12-27T11:12:11Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1294,10 +1295,10 @@
         "爬虫/数据"
       ],
       "language": "Rust",
-      "stars": 42242,
-      "forks": 3435,
+      "stars": 45480,
+      "forks": 3707,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T23:31:05Z",
+      "pushedAt": "2026-12-27T20:22:01Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1321,10 +1322,10 @@
         "虚拟机"
       ],
       "language": "Go",
-      "stars": 12141,
-      "forks": 1405,
+      "stars": 12794,
+      "forks": 1477,
       "license": "MIT",
-      "pushedAt": "2026-12-20T17:35:44Z",
+      "pushedAt": "2026-12-27T12:49:52Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1346,7 +1347,7 @@
         "游戏移植"
       ],
       "language": "C++",
-      "stars": 938,
+      "stars": 967,
       "forks": 59,
       "license": "GPL-3.0",
       "pushedAt": "2026-12-18T23:45:04Z",
@@ -1373,8 +1374,8 @@
         "前端工程"
       ],
       "language": null,
-      "stars": 31281,
-      "forks": 1402,
+      "stars": 31893,
+      "forks": 1441,
       "license": "Apache-2.0",
       "pushedAt": "2026-12-14T14:55:30Z",
       "archived": false,
@@ -1398,8 +1399,8 @@
         "系统工具"
       ],
       "language": "Swift",
-      "stars": 11180,
-      "forks": 2909,
+      "stars": 11555,
+      "forks": 2929,
       "license": "GPL-3.0",
       "pushedAt": "2026-12-24T03:34:43Z",
       "archived": false,
@@ -1426,10 +1427,10 @@
         "跨平台"
       ],
       "language": "Rust",
-      "stars": 26141,
-      "forks": 2142,
+      "stars": 27537,
+      "forks": 2253,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-20T23:29:15Z",
+      "pushedAt": "2026-12-27T07:34:54Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1453,10 +1454,10 @@
         "组件库"
       ],
       "language": "TypeScript",
-      "stars": 36826,
-      "forks": 2851,
+      "stars": 38062,
+      "forks": 2889,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:46:16Z",
+      "pushedAt": "2026-12-27T22:17:11Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1480,10 +1481,10 @@
         "效率工具"
       ],
       "language": "TypeScript",
-      "stars": 198889,
-      "forks": 12878,
+      "stars": 216942,
+      "forks": 14171,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:48:37Z",
+      "pushedAt": "2026-12-27T22:20:10Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1506,8 +1507,8 @@
         "逆向分析"
       ],
       "language": "C",
-      "stars": 3040,
-      "forks": 320,
+      "stars": 3114,
+      "forks": 335,
       "license": "GPL-2.0",
       "pushedAt": "2026-12-13T05:03:06Z",
       "archived": false,
@@ -1533,10 +1534,10 @@
         "爬虫/数据"
       ],
       "language": "Python",
-      "stars": 22565,
-      "forks": 3563,
+      "stars": 22984,
+      "forks": 3622,
       "license": "MIT",
-      "pushedAt": "2026-12-18T02:31:07Z",
+      "pushedAt": "2026-12-27T09:19:15Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1560,8 +1561,8 @@
         "知识库/RAG"
       ],
       "language": "TypeScript",
-      "stars": 25631,
-      "forks": 3271,
+      "stars": 25811,
+      "forks": 3298,
       "license": "MIT",
       "pushedAt": "2026-11-03T09:29:14Z",
       "archived": false,
@@ -1585,7 +1586,7 @@
         "游戏移植"
       ],
       "language": "C",
-      "stars": 1264,
+      "stars": 1267,
       "forks": 85,
       "license": "GPL-3.0",
       "pushedAt": "2026-11-11T19:20:58Z",
@@ -1613,10 +1614,10 @@
         "代码编辑器"
       ],
       "language": "Rust",
-      "stars": 97323,
-      "forks": 12220,
+      "stars": 97710,
+      "forks": 12267,
       "license": null,
-      "pushedAt": "2026-12-20T18:08:54Z",
+      "pushedAt": "2026-12-27T15:57:30Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1640,10 +1641,10 @@
         "本地部署"
       ],
       "language": "Go",
-      "stars": 693,
-      "forks": 124,
+      "stars": 691,
+      "forks": 126,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-19T19:19:14Z",
+      "pushedAt": "2026-12-27T11:26:00Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1667,10 +1668,10 @@
         "PPT/设计"
       ],
       "language": "TypeScript",
-      "stars": 20163,
-      "forks": 1083,
+      "stars": 20229,
+      "forks": 1086,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T09:02:15Z",
+      "pushedAt": "2026-12-24T19:39:51Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1694,10 +1695,10 @@
         "音视频"
       ],
       "language": "Rust",
-      "stars": 2752,
-      "forks": 250,
+      "stars": 2870,
+      "forks": 265,
       "license": null,
-      "pushedAt": "2026-12-19T10:13:54Z",
+      "pushedAt": "2026-12-26T21:41:59Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1721,10 +1722,10 @@
         "逆向分析"
       ],
       "language": "Python",
-      "stars": 20654,
-      "forks": 2910,
+      "stars": 22286,
+      "forks": 3102,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-19T02:03:40Z",
+      "pushedAt": "2026-12-27T14:00:39Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1747,10 +1748,10 @@
         "PPT/设计"
       ],
       "language": "JavaScript",
-      "stars": 32280,
-      "forks": 2172,
+      "stars": 34361,
+      "forks": 2323,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-18T15:01:16Z",
+      "pushedAt": "2026-12-26T17:09:55Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1775,8 +1776,8 @@
         "安卓隐私"
       ],
       "language": "Kotlin",
-      "stars": 3973,
-      "forks": 342,
+      "stars": 4018,
+      "forks": 349,
       "license": "MIT",
       "pushedAt": "2026-12-19T15:42:33Z",
       "archived": false,
@@ -1802,10 +1803,10 @@
         "本地开发"
       ],
       "language": "Java",
-      "stars": 32640,
-      "forks": 3676,
+      "stars": 32732,
+      "forks": 3689,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:48:07Z",
+      "pushedAt": "2026-12-27T22:17:56Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1830,8 +1831,8 @@
         "本地优先"
       ],
       "language": "TypeScript",
-      "stars": 5406,
-      "forks": 145,
+      "stars": 5412,
+      "forks": 147,
       "license": "MIT",
       "pushedAt": "2026-12-20T07:35:46Z",
       "archived": false,
@@ -1858,10 +1859,10 @@
         "爬虫框架"
       ],
       "language": "Python",
-      "stars": 110079,
-      "forks": 11623,
+      "stars": 110763,
+      "forks": 11698,
       "license": "BSD-3-Clause",
-      "pushedAt": "2026-12-19T17:37:16Z",
+      "pushedAt": "2026-12-26T16:04:24Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1885,10 +1886,10 @@
         "爬虫/数据"
       ],
       "language": "Python",
-      "stars": 20645,
-      "forks": 1947,
+      "stars": 21057,
+      "forks": 2030,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T17:46:09Z",
+      "pushedAt": "2026-12-27T17:05:14Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1913,10 +1914,10 @@
         "大模型"
       ],
       "language": "TypeScript",
-      "stars": 106663,
-      "forks": 17810,
+      "stars": 114188,
+      "forks": 18744,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:43:45Z",
+      "pushedAt": "2026-12-27T22:20:20Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1939,10 +1940,10 @@
         "硬核DIY"
       ],
       "language": "C#",
-      "stars": 12180,
-      "forks": 488,
+      "stars": 12373,
+      "forks": 500,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-20T09:20:47Z",
+      "pushedAt": "2026-12-23T08:29:28Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1967,10 +1968,10 @@
         "大模型"
       ],
       "language": "Rust",
-      "stars": 29344,
-      "forks": 2207,
+      "stars": 29655,
+      "forks": 2230,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T20:23:52Z",
+      "pushedAt": "2026-12-23T05:49:53Z",
       "archived": false,
       "resolution": "local"
     },
@@ -1994,10 +1995,10 @@
         "软件复刻"
       ],
       "language": "Rust",
-      "stars": 54423,
-      "forks": 10692,
+      "stars": 56386,
+      "forks": 10999,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-19T08:32:01Z",
+      "pushedAt": "2026-12-27T18:18:11Z",
       "archived": false,
       "resolution": "local"
     },
@@ -2021,10 +2022,10 @@
         "强化学习"
       ],
       "language": "Rust",
-      "stars": 14576,
-      "forks": 1888,
+      "stars": 14728,
+      "forks": 1915,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T19:20:42Z",
+      "pushedAt": "2026-12-27T21:39:07Z",
       "archived": false,
       "resolution": "local"
     },
@@ -2048,10 +2049,10 @@
         "桌面应用"
       ],
       "language": "TypeScript",
-      "stars": 11342,
-      "forks": 1571,
+      "stars": 11659,
+      "forks": 1647,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-21T00:39:50Z",
+      "pushedAt": "2026-12-27T22:15:53Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2075,10 +2076,10 @@
         "Python"
       ],
       "language": "TypeScript",
-      "stars": 126895,
-      "forks": 24213,
+      "stars": 127576,
+      "forks": 24289,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-15T21:48:11Z",
+      "pushedAt": "2026-12-23T21:09:35Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2103,10 +2104,10 @@
         "Python"
       ],
       "language": "TypeScript",
-      "stars": 43040,
-      "forks": 4963,
+      "stars": 43340,
+      "forks": 5013,
       "license": "MIT",
-      "pushedAt": "2026-12-20T21:42:41Z",
+      "pushedAt": "2026-12-27T21:46:14Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2130,8 +2131,8 @@
         "爬虫/数据"
       ],
       "language": "Python",
-      "stars": 50393,
-      "forks": 8271,
+      "stars": 50730,
+      "forks": 8323,
       "license": "MIT",
       "pushedAt": "2026-04-13T12:38:49Z",
       "archived": false,
@@ -2157,10 +2158,10 @@
         "本地部署"
       ],
       "language": "TypeScript",
-      "stars": 6161,
-      "forks": 1291,
+      "stars": 6298,
+      "forks": 1315,
       "license": "MIT",
-      "pushedAt": "2026-12-17T02:01:47Z",
+      "pushedAt": "2026-12-25T01:01:10Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2183,8 +2184,8 @@
         "效率工具"
       ],
       "language": "Python",
-      "stars": 9879,
-      "forks": 824,
+      "stars": 9989,
+      "forks": 825,
       "license": "MIT",
       "pushedAt": "2026-12-12T04:35:14Z",
       "archived": false,
@@ -2210,8 +2211,8 @@
         "TypeScript"
       ],
       "language": "JavaScript",
-      "stars": 43943,
-      "forks": 3118,
+      "stars": 44493,
+      "forks": 3136,
       "license": "AGPL-3.0",
       "pushedAt": "2026-12-10T10:01:44Z",
       "archived": false,
@@ -2236,8 +2237,8 @@
         "底层优化"
       ],
       "language": "C",
-      "stars": 24416,
-      "forks": 2521,
+      "stars": 25016,
+      "forks": 2569,
       "license": null,
       "pushedAt": "2026-12-02T20:46:10Z",
       "archived": false,
@@ -2263,8 +2264,8 @@
         "效率工具"
       ],
       "language": "JavaScript",
-      "stars": 217201,
-      "forks": 12795,
+      "stars": 220542,
+      "forks": 13117,
       "license": "MIT",
       "pushedAt": "2026-12-14T17:44:57Z",
       "archived": false,
@@ -2290,10 +2291,10 @@
         "算法引擎"
       ],
       "language": "TypeScript",
-      "stars": 21572,
-      "forks": 4191,
+      "stars": 21874,
+      "forks": 4252,
       "license": "MIT",
-      "pushedAt": "2026-12-19T00:56:54Z",
+      "pushedAt": "2026-12-27T16:34:26Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2317,10 +2318,10 @@
         "无广告"
       ],
       "language": "Kotlin",
-      "stars": 15113,
-      "forks": 1310,
+      "stars": 15554,
+      "forks": 1342,
       "license": "MIT",
-      "pushedAt": "2026-12-18T08:11:46Z",
+      "pushedAt": "2026-12-27T04:43:44Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2344,10 +2345,10 @@
         "教育学习"
       ],
       "language": "Python",
-      "stars": 11319,
-      "forks": 3059,
+      "stars": 11605,
+      "forks": 3116,
       "license": null,
-      "pushedAt": "2026-12-20T05:39:11Z",
+      "pushedAt": "2026-12-27T14:55:01Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2370,10 +2371,10 @@
         "效率工具"
       ],
       "language": "JavaScript",
-      "stars": 100263,
-      "forks": 2918,
+      "stars": 102418,
+      "forks": 3010,
       "license": null,
-      "pushedAt": "2026-12-20T13:05:11Z",
+      "pushedAt": "2026-12-27T08:31:15Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2397,10 +2398,10 @@
         "本地部署"
       ],
       "language": "C#",
-      "stars": 37980,
-      "forks": 2146,
+      "stars": 40010,
+      "forks": 2260,
       "license": "MIT",
-      "pushedAt": "2026-12-18T16:14:58Z",
+      "pushedAt": "2026-12-25T13:59:40Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2423,8 +2424,8 @@
         "安全隐私"
       ],
       "language": "PowerShell",
-      "stars": 46627,
-      "forks": 7043,
+      "stars": 46933,
+      "forks": 7087,
       "license": "MIT",
       "pushedAt": "2026-12-20T03:20:13Z",
       "archived": false,
@@ -2450,10 +2451,10 @@
         "TypeScript"
       ],
       "language": "TypeScript",
-      "stars": 505667,
-      "forks": 120785,
+      "stars": 512654,
+      "forks": 121625,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:26:36Z",
+      "pushedAt": "2026-12-27T22:14:26Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2477,10 +2478,10 @@
         "Docker"
       ],
       "language": "TypeScript",
-      "stars": 27997,
-      "forks": 32509,
+      "stars": 28359,
+      "forks": 32639,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-20T08:50:33Z",
+      "pushedAt": "2026-12-27T09:10:11Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2504,10 +2505,10 @@
         "本地部署"
       ],
       "language": "Rust",
-      "stars": 24348,
-      "forks": 8201,
+      "stars": 24665,
+      "forks": 8238,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-24T06:49:39Z",
+      "pushedAt": "2026-12-27T20:38:54Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2529,8 +2530,8 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 5214,
-      "forks": 513,
+      "stars": 5231,
+      "forks": 515,
       "license": "MIT",
       "pushedAt": "2026-10-22T13:45:15Z",
       "archived": false,
@@ -2555,10 +2556,10 @@
         "桌面应用"
       ],
       "language": "Rust",
-      "stars": 85777,
-      "forks": 14843,
+      "stars": 86318,
+      "forks": 14880,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-24T07:50:59Z",
+      "pushedAt": "2026-12-27T22:11:25Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2581,10 +2582,10 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 86188,
-      "forks": 7820,
+      "stars": 88120,
+      "forks": 7830,
       "license": "MIT",
-      "pushedAt": "2026-12-20T18:42:02Z",
+      "pushedAt": "2026-12-27T18:42:21Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2607,8 +2608,8 @@
         "电子书"
       ],
       "language": "JavaScript",
-      "stars": 71592,
-      "forks": 7083,
+      "stars": 71716,
+      "forks": 7092,
       "license": null,
       "pushedAt": "2026-12-15T12:04:12Z",
       "archived": false,
@@ -2633,8 +2634,8 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 7080,
-      "forks": 836,
+      "stars": 7056,
+      "forks": 835,
       "license": "MIT",
       "pushedAt": "2026-12-11T07:31:57Z",
       "archived": false,
@@ -2659,10 +2660,10 @@
         "TypeScript"
       ],
       "language": "TypeScript",
-      "stars": 12382,
-      "forks": 2824,
+      "stars": 12617,
+      "forks": 2870,
       "license": "MIT",
-      "pushedAt": "2026-12-20T18:55:25Z",
+      "pushedAt": "2026-12-27T21:06:41Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2685,10 +2686,10 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 76136,
-      "forks": 9293,
+      "stars": 76740,
+      "forks": 9319,
       "license": "MIT",
-      "pushedAt": "2026-12-23T21:02:23Z",
+      "pushedAt": "2026-12-24T17:09:17Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2711,10 +2712,10 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 47360,
-      "forks": 1856,
+      "stars": 47320,
+      "forks": 1862,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-23T22:46:17Z",
+      "pushedAt": "2026-12-24T09:47:09Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2737,10 +2738,10 @@
         "基础设施"
       ],
       "language": "Go",
-      "stars": 15385,
-      "forks": 865,
+      "stars": 15432,
+      "forks": 871,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T20:43:06Z",
+      "pushedAt": "2026-12-22T22:27:51Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2763,10 +2764,10 @@
         "底层原理"
       ],
       "language": "Markdown",
-      "stars": 570191,
-      "forks": 53178,
+      "stars": 571511,
+      "forks": 53241,
       "license": null,
-      "pushedAt": "2026-11-19T05:32:02Z",
+      "pushedAt": "2026-12-22T06:37:35Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2789,10 +2790,10 @@
         "浏览器自动化"
       ],
       "language": "TypeScript",
-      "stars": 11163,
-      "forks": 840,
+      "stars": 11257,
+      "forks": 850,
       "license": "MIT",
-      "pushedAt": "2026-12-18T13:17:54Z",
+      "pushedAt": "2026-12-24T12:39:32Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2816,8 +2817,8 @@
         "Skill 技能"
       ],
       "language": "Python",
-      "stars": 11041,
-      "forks": 801,
+      "stars": 11462,
+      "forks": 835,
       "license": null,
       "pushedAt": "2026-11-11T10:56:20Z",
       "archived": false,
@@ -2842,10 +2843,10 @@
         "效率工具"
       ],
       "language": "Python",
-      "stars": 3419,
-      "forks": 411,
+      "stars": 3305,
+      "forks": 413,
       "license": "MIT",
-      "pushedAt": "2026-12-18T04:51:36Z",
+      "pushedAt": "2026-12-24T03:43:30Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2868,10 +2869,10 @@
         "知识库/RAG"
       ],
       "language": "HTML",
-      "stars": 79738,
-      "forks": 7071,
+      "stars": 80250,
+      "forks": 7114,
       "license": "CC-BY-4.0",
-      "pushedAt": "2026-12-20T04:39:28Z",
+      "pushedAt": "2026-12-26T06:58:44Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2894,10 +2895,10 @@
         "效率工具"
       ],
       "language": "JavaScript",
-      "stars": 112731,
-      "forks": 7758,
+      "stars": 114664,
+      "forks": 7896,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T14:47:55Z",
+      "pushedAt": "2026-12-27T16:48:14Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2921,10 +2922,10 @@
         "Go"
       ],
       "language": "Go",
-      "stars": 39727,
-      "forks": 5701,
+      "stars": 40117,
+      "forks": 5783,
       "license": null,
-      "pushedAt": "2026-12-19T00:58:24Z",
+      "pushedAt": "2026-12-27T14:35:15Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2947,10 +2948,10 @@
         "内容创作"
       ],
       "language": "TypeScript",
-      "stars": 33249,
-      "forks": 3989,
+      "stars": 33661,
+      "forks": 4047,
       "license": null,
-      "pushedAt": "2026-12-20T01:50:32Z",
+      "pushedAt": "2026-12-24T12:01:47Z",
       "archived": false,
       "resolution": "override"
     },
@@ -2973,10 +2974,10 @@
         "本地部署"
       ],
       "language": "Rust",
-      "stars": 18302,
-      "forks": 2274,
+      "stars": 18290,
+      "forks": 2273,
       "license": "Apache-2.0",
-      "pushedAt": "2026-07-02T08:13:12Z",
+      "pushedAt": "2026-12-22T10:26:34Z",
       "archived": true,
       "resolution": "override"
     },
@@ -2998,10 +2999,10 @@
         "多智能体"
       ],
       "language": "Rust",
-      "stars": 38181,
-      "forks": 4982,
+      "stars": 38240,
+      "forks": 4983,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-21T00:36:08Z",
+      "pushedAt": "2026-12-27T20:02:00Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3024,8 +3025,8 @@
         "Python"
       ],
       "language": "JavaScript",
-      "stars": 18212,
-      "forks": 2934,
+      "stars": 18379,
+      "forks": 2943,
       "license": "GPL-3.0",
       "pushedAt": "2026-12-17T10:56:25Z",
       "archived": false,
@@ -3050,10 +3051,10 @@
         "TypeScript"
       ],
       "language": "JavaScript",
-      "stars": 95759,
-      "forks": 8997,
+      "stars": 95983,
+      "forks": 9002,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:04:29Z",
+      "pushedAt": "2026-12-27T14:21:00Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3075,8 +3076,8 @@
         "创意工具"
       ],
       "language": "Python",
-      "stars": 2225,
-      "forks": 276,
+      "stars": 2244,
+      "forks": 278,
       "license": null,
       "pushedAt": "2026-09-22T06:51:32Z",
       "archived": false,
@@ -3101,8 +3102,8 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 6822,
-      "forks": 991,
+      "stars": 6840,
+      "forks": 996,
       "license": "MIT",
       "pushedAt": "2026-05-11T05:44:09Z",
       "archived": false,
@@ -3126,8 +3127,8 @@
         "大模型"
       ],
       "language": "Python",
-      "stars": 2932,
-      "forks": 2763,
+      "stars": 2951,
+      "forks": 2774,
       "license": "AGPL-3.0",
       "pushedAt": "2026-12-05T17:54:11Z",
       "archived": false,
@@ -3151,8 +3152,8 @@
         "AI Agent"
       ],
       "language": "HTML",
-      "stars": 31556,
-      "forks": 2150,
+      "stars": 31797,
+      "forks": 2152,
       "license": "AGPL-3.0",
       "pushedAt": "2026-10-30T12:45:28Z",
       "archived": false,
@@ -3176,8 +3177,8 @@
         "效率工具"
       ],
       "language": "HTML",
-      "stars": 9485,
-      "forks": 788,
+      "stars": 9552,
+      "forks": 791,
       "license": "MIT",
       "pushedAt": "2026-09-14T07:36:59Z",
       "archived": false,
@@ -3201,10 +3202,10 @@
         "笔记工具"
       ],
       "language": "Rust",
-      "stars": 5781,
-      "forks": 355,
+      "stars": 5807,
+      "forks": 362,
       "license": "MIT",
-      "pushedAt": "2026-11-03T16:18:43Z",
+      "pushedAt": "2026-12-22T14:16:28Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3226,8 +3227,8 @@
         "AI Agent"
       ],
       "language": "JavaScript",
-      "stars": 11975,
-      "forks": 979,
+      "stars": 12105,
+      "forks": 983,
       "license": "AGPL-3.0",
       "pushedAt": "2026-11-06T08:26:30Z",
       "archived": false,
@@ -3252,8 +3253,8 @@
         "内容创作"
       ],
       "language": null,
-      "stars": 13604,
-      "forks": 1563,
+      "stars": 13678,
+      "forks": 1578,
       "license": "MIT",
       "pushedAt": "2026-12-15T02:45:00Z",
       "archived": false,
@@ -3278,10 +3279,10 @@
         "语音合成"
       ],
       "language": "Python",
-      "stars": 131506,
-      "forks": 14815,
+      "stars": 136526,
+      "forks": 15328,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-20T16:29:12Z",
+      "pushedAt": "2026-12-27T21:57:15Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3304,10 +3305,10 @@
         "安全隐私"
       ],
       "language": "Rust",
-      "stars": 3100,
-      "forks": 151,
+      "stars": 2589,
+      "forks": 133,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-14T09:16:02Z",
+      "pushedAt": "2026-12-21T09:12:23Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3330,8 +3331,8 @@
         "时序预测"
       ],
       "language": "Python",
-      "stars": 36564,
-      "forks": 3631,
+      "stars": 36708,
+      "forks": 3651,
       "license": "Apache-2.0",
       "pushedAt": "2026-12-17T23:53:29Z",
       "archived": false,
@@ -3355,10 +3356,10 @@
         "本地部署"
       ],
       "language": "Rust",
-      "stars": 7939,
-      "forks": 1200,
+      "stars": 7577,
+      "forks": 1083,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-21T00:18:21Z",
+      "pushedAt": "2026-12-27T00:17:56Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3380,10 +3381,10 @@
         "API 网关"
       ],
       "language": "Python",
-      "stars": 81303,
-      "forks": 12527,
+      "stars": 82383,
+      "forks": 12691,
       "license": null,
-      "pushedAt": "2026-12-19T11:08:44Z",
+      "pushedAt": "2026-12-26T05:07:03Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3405,8 +3406,8 @@
         "推理优化"
       ],
       "language": "Python",
-      "stars": 18116,
-      "forks": 1798,
+      "stars": 18153,
+      "forks": 1799,
       "license": "Apache-2.0",
       "pushedAt": "2026-12-18T11:17:54Z",
       "archived": false,
@@ -3431,8 +3432,8 @@
         "大模型"
       ],
       "language": "JavaScript",
-      "stars": 36793,
-      "forks": 3479,
+      "stars": 36982,
+      "forks": 3489,
       "license": "MIT",
       "pushedAt": "2026-12-17T00:26:42Z",
       "archived": false,
@@ -3458,10 +3459,10 @@
         "Python"
       ],
       "language": "TypeScript",
-      "stars": 64462,
-      "forks": 6784,
+      "stars": 64738,
+      "forks": 6834,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-19T14:02:45Z",
+      "pushedAt": "2026-12-27T12:01:40Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3483,10 +3484,10 @@
         "效率工具"
       ],
       "language": "Python",
-      "stars": 76679,
-      "forks": 24153,
+      "stars": 77237,
+      "forks": 24219,
       "license": "MIT",
-      "pushedAt": "2026-12-20T19:23:23Z",
+      "pushedAt": "2026-12-27T20:03:00Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3509,10 +3510,10 @@
         "TypeScript"
       ],
       "language": "JavaScript",
-      "stars": 69847,
-      "forks": 13924,
+      "stars": 70327,
+      "forks": 14013,
       "license": null,
-      "pushedAt": "2026-12-20T20:26:13Z",
+      "pushedAt": "2026-12-27T21:35:56Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3535,10 +3536,10 @@
         "TypeScript"
       ],
       "language": "Shell",
-      "stars": 353852,
-      "forks": 29987,
+      "stars": 358565,
+      "forks": 30358,
       "license": "MIT",
-      "pushedAt": "2026-12-19T13:36:11Z",
+      "pushedAt": "2026-12-27T21:34:04Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3561,10 +3562,10 @@
         "效率工具"
       ],
       "language": "HTML",
-      "stars": 146167,
-      "forks": 15909,
+      "stars": 146614,
+      "forks": 15997,
       "license": null,
-      "pushedAt": "2026-12-20T20:09:13Z",
+      "pushedAt": "2026-12-27T19:31:28Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3588,10 +3589,10 @@
         "Python"
       ],
       "language": "Python",
-      "stars": 148700,
-      "forks": 21947,
+      "stars": 149646,
+      "forks": 22113,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T19:52:46Z",
+      "pushedAt": "2026-12-27T21:03:39Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3614,10 +3615,10 @@
         "效率工具"
       ],
       "language": "Go",
-      "stars": 61063,
-      "forks": 8031,
+      "stars": 61958,
+      "forks": 8144,
       "license": null,
-      "pushedAt": "2026-12-20T22:12:00Z",
+      "pushedAt": "2026-12-27T20:30:27Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3640,10 +3641,10 @@
         "本地部署"
       ],
       "language": "TypeScript",
-      "stars": 95288,
-      "forks": 15216,
+      "stars": 97004,
+      "forks": 15559,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:36:46Z",
+      "pushedAt": "2026-12-27T22:12:06Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3666,10 +3667,10 @@
         "Claude Code"
       ],
       "language": "HTML",
-      "stars": 83227,
-      "forks": 5726,
+      "stars": 84340,
+      "forks": 5700,
       "license": "MIT",
-      "pushedAt": "2026-12-19T23:24:47Z",
+      "pushedAt": "2026-12-26T19:29:46Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3692,10 +3693,10 @@
         "模型微调"
       ],
       "language": "Python",
-      "stars": 84797,
-      "forks": 7945,
+      "stars": 85456,
+      "forks": 8030,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-21T00:48:49Z",
+      "pushedAt": "2026-12-27T22:18:21Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3718,10 +3719,10 @@
         "AI Agent"
       ],
       "language": "JavaScript",
-      "stars": 125935,
-      "forks": 13128,
+      "stars": 127011,
+      "forks": 13215,
       "license": "MIT",
-      "pushedAt": "2026-12-19T18:46:25Z",
+      "pushedAt": "2026-12-23T22:32:00Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3744,10 +3745,10 @@
         "协作办公"
       ],
       "language": "Rust",
-      "stars": 7121,
-      "forks": 685,
+      "stars": 7233,
+      "forks": 697,
       "license": "AGPL-3.0",
-      "pushedAt": "2026-12-19T20:09:44Z",
+      "pushedAt": "2026-12-24T03:15:52Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3770,10 +3771,10 @@
         "桌面应用"
       ],
       "language": "TypeScript",
-      "stars": 24833,
-      "forks": 2555,
+      "stars": 24896,
+      "forks": 2562,
       "license": null,
-      "pushedAt": "2026-12-20T16:23:36Z",
+      "pushedAt": "2026-12-27T16:18:54Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3797,10 +3798,10 @@
         "本地部署"
       ],
       "language": "Python",
-      "stars": 15141,
-      "forks": 1817,
+      "stars": 15194,
+      "forks": 1825,
       "license": "MIT",
-      "pushedAt": "2026-12-14T09:10:54Z",
+      "pushedAt": "2026-12-27T17:20:11Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3823,10 +3824,10 @@
         "TypeScript"
       ],
       "language": "TypeScript",
-      "stars": 123331,
-      "forks": 20601,
+      "stars": 124790,
+      "forks": 20824,
       "license": "MIT",
-      "pushedAt": "2026-12-21T00:40:00Z",
+      "pushedAt": "2026-12-27T22:18:49Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3850,10 +3851,10 @@
         "密码管理"
       ],
       "language": "Go",
-      "stars": 7383,
-      "forks": 585,
+      "stars": 7395,
+      "forks": 593,
       "license": "MIT",
-      "pushedAt": "2026-12-20T21:05:27Z",
+      "pushedAt": "2026-12-27T08:37:48Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3877,10 +3878,10 @@
         "AI Agent"
       ],
       "language": "Rust",
-      "stars": 7443,
-      "forks": 409,
+      "stars": 7505,
+      "forks": 410,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T21:38:50Z",
+      "pushedAt": "2026-12-27T15:56:28Z",
       "archived": false,
       "resolution": "override"
     },
@@ -3902,8 +3903,8 @@
         "桌面应用"
       ],
       "language": "C#",
-      "stars": 7847,
-      "forks": 408,
+      "stars": 7893,
+      "forks": 413,
       "license": "MIT",
       "pushedAt": "2026-12-20T02:53:03Z",
       "archived": false,
@@ -3928,8 +3929,8 @@
         "效率工具"
       ],
       "language": "Go",
-      "stars": 3580,
-      "forks": 136,
+      "stars": 3585,
+      "forks": 137,
       "license": "MIT",
       "pushedAt": "2026-08-10T11:59:54Z",
       "archived": false,
@@ -3953,8 +3954,8 @@
         "AI Agent"
       ],
       "language": "Python",
-      "stars": 24032,
-      "forks": 2665,
+      "stars": 24542,
+      "forks": 2751,
       "license": "MIT",
       "pushedAt": "2026-09-25T01:25:54Z",
       "archived": false,
@@ -3979,10 +3980,10 @@
         "AI Agent"
       ],
       "language": "Python",
-      "stars": 36411,
-      "forks": 4745,
+      "stars": 37071,
+      "forks": 4858,
       "license": "MIT",
-      "pushedAt": "2026-12-16T00:40:46Z",
+      "pushedAt": "2026-12-24T14:41:30Z",
       "archived": false,
       "resolution": "override"
     },
@@ -4005,10 +4006,10 @@
         "电子书"
       ],
       "language": "Python",
-      "stars": 3058,
-      "forks": 241,
+      "stars": 3076,
+      "forks": 243,
       "license": "GPL-3.0",
-      "pushedAt": "2026-12-20T15:04:03Z",
+      "pushedAt": "2026-12-25T08:03:57Z",
       "archived": false,
       "resolution": "override"
     },
@@ -4032,10 +4033,10 @@
         "Go"
       ],
       "language": "Python",
-      "stars": 26722,
-      "forks": 2195,
+      "stars": 26796,
+      "forks": 2211,
       "license": null,
-      "pushedAt": "2026-12-20T23:01:55Z",
+      "pushedAt": "2026-12-27T18:53:52Z",
       "archived": false,
       "resolution": "override"
     },
@@ -4058,10 +4059,10 @@
         "效率工具"
       ],
       "language": "Shell",
-      "stars": 341331,
-      "forks": 30365,
+      "stars": 344524,
+      "forks": 30540,
       "license": "MIT",
-      "pushedAt": "2026-12-18T17:52:18Z",
+      "pushedAt": "2026-12-25T21:18:50Z",
       "archived": false,
       "resolution": "override"
     },
@@ -4083,10 +4084,10 @@
         "云端电脑"
       ],
       "language": "TypeScript",
-      "stars": 10033,
-      "forks": 604,
+      "stars": 10045,
+      "forks": 608,
       "license": "MIT",
-      "pushedAt": "2026-12-18T15:39:06Z",
+      "pushedAt": "2026-12-24T16:21:36Z",
       "archived": false,
       "resolution": "override"
     }
