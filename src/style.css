@@ -53,6 +53,47 @@
   color-scheme: light;
 }
 
+/* 45° 对角斜扫主题切换（View Transitions API） */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 0;
+}
+
+::view-transition-new(root) {
+  z-index: 1;
+  animation: theme-wipe var(--wipe-ms, 620ms) cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+@keyframes theme-wipe {
+  from {
+    clip-path: polygon(
+      var(--wipe-x, 0px) var(--wipe-y, 0px),
+      var(--wipe-x, 0px) var(--wipe-y, 0px),
+      var(--wipe-x, 0px) var(--wipe-y, 0px)
+    );
+  }
+  to {
+    clip-path: polygon(
+      var(--wipe-x, 0px) var(--wipe-y, 0px),
+      calc(var(--wipe-x, 0px) + var(--wipe-ax, 100vmax))
+        calc(var(--wipe-y, 0px) + var(--wipe-ay, 0px)),
+      calc(var(--wipe-x, 0px) + var(--wipe-bx, 0px))
+        calc(var(--wipe-y, 0px) + var(--wipe-by, 100vmax))
+    );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -167,14 +208,13 @@ select {
   flex-shrink: 0;
   border-radius: 10px;
   object-fit: cover;
-  border: 1px solid var(--border-strong);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
-  transition: transform 0.16s ease, border-color 0.16s ease;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
 
 .brand-home-link:hover .brand-logo {
   transform: scale(1.04);
-  border-color: var(--seal);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22);
 }
 
 .brand-home-link:active .brand-logo {
@@ -298,7 +338,7 @@ select {
   inline-size: 100%;
   min-block-size: 38px;
   padding-block: 7px;
-  padding-inline: 34px 42px;
+  padding-inline: 34px 58px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-strong);
   background: var(--bg-surface);
@@ -329,6 +369,7 @@ select {
   border: 1px solid var(--border-subtle);
   background: var(--bg-subtle);
   color: var(--ink-muted);
+  white-space: nowrap;
   pointer-events: none;
 }
 
@@ -379,6 +420,18 @@ select {
   background: var(--seal-soft);
   border-color: var(--seal);
   color: var(--seal-ink);
+}
+
+.icon-btn.is-qr {
+  border-color: light-dark(rgba(7, 193, 96, 0.35), rgba(7, 193, 96, 0.4));
+  color: light-dark(#0a7f42, #53d98e);
+  background: light-dark(rgba(7, 193, 96, 0.07), rgba(7, 193, 96, 0.12));
+}
+
+.icon-btn.is-qr:hover {
+  border-color: light-dark(#07c160, #53d98e);
+  background: light-dark(rgba(7, 193, 96, 0.14), rgba(7, 193, 96, 0.2));
+  color: light-dark(#0a7f42, #53d98e);
 }
 
 /* ---------- Hero Stats Strip ---------- */
@@ -596,6 +649,9 @@ select {
 }
 
 .text-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   border: none;
   background: transparent;
   color: var(--seal-ink);
@@ -604,6 +660,14 @@ select {
   padding: 4px 6px;
   border-radius: 4px;
   cursor: pointer;
+}
+
+.text-link-btn svg,
+.tag-chip svg,
+.subtle-btn svg,
+.nav-pill-link svg,
+.gh-cta svg {
+  flex-shrink: 0;
 }
 
 .text-link-btn:hover {
@@ -993,6 +1057,16 @@ select {
   margin-block-start: 2px;
 }
 
+.dialog-stat-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dialog-stat-stars svg {
+  color: var(--star-color);
+}
+
 .dialog-body {
   margin: 0;
   font-size: 0.94rem;
@@ -1116,30 +1190,17 @@ select {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 18px;
-}
-
-.footer-links a {
-  text-decoration: none;
-  color: var(--ink-secondary);
-  font-weight: 500;
-}
-
-.footer-links a:hover {
-  color: var(--seal-ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  gap: 8px;
 }
 
 .footer-qr-card {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 12px 16px;
+  gap: 10px;
+  padding: 8px 12px;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border-subtle);
   background: var(--bg-page);
-  max-inline-size: 380px;
 }
 
 .footer-qr-thumb-btn {
@@ -1153,23 +1214,6 @@ select {
 
 .footer-qr-thumb-btn:hover .qr-frame {
   border-color: var(--seal);
-}
-
-.footer-qr-copy {
-  min-inline-size: 0;
-}
-
-.footer-qr-title {
-  font-weight: 700;
-  font-size: 0.88rem;
-  color: var(--ink-primary);
-}
-
-.footer-qr-desc {
-  margin: 3px 0 6px;
-  font-size: 0.78rem;
-  line-height: 1.5;
-  color: var(--ink-secondary);
 }
 
 /* ---------- Responsive Mobile Polish ---------- */
@@ -1224,10 +1268,14 @@ select {
 @media (pointer: coarse) {
   .cat-pill,
   .tag-chip,
-  .icon-btn,
   .subtle-btn,
   .gh-cta {
     min-block-size: 40px;
+  }
+
+  .icon-btn {
+    min-inline-size: 44px;
+    min-block-size: 44px;
   }
 }
 

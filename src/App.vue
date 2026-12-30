@@ -7,10 +7,11 @@ import FilterPanel from './components/FilterPanel.vue'
 import RepoCard from './components/RepoCard.vue'
 import RepoDetailDialog from './components/RepoDetailDialog.vue'
 import WechatQrDialog from './components/WechatQrDialog.vue'
+import UiIcon from './components/UiIcon.vue'
 
 const store = useCatalogStore()
 const qrDialogOpen = ref(false)
-const logoUrl = `${import.meta.env.BASE_URL}images/logo.webp`
+const logoUrl = `${import.meta.env.BASE_URL}images/logo.svg`
 const qrUrl = `${import.meta.env.BASE_URL}images/wechat-channels-qr.webp`
 
 const latestRepo = computed(() => store.allRepos[0] ?? null)
@@ -57,12 +58,18 @@ onMounted(() => {
 
     <div v-else-if="store.error" class="state-panel" role="alert">
       <p>{{ store.error }}</p>
-      <button type="button" class="gh-cta" @click="store.init()">重新加载</button>
+      <button type="button" class="gh-cta" @click="store.init()">
+        <UiIcon name="refresh" :size="14" />
+        <span>重新加载</span>
+      </button>
     </div>
 
     <div v-else-if="store.filteredRepos.length === 0" class="state-panel">
       <p>没有找到符合当前筛选条件的开源仓库</p>
-      <button type="button" class="gh-cta" @click="store.resetFilters()">清空筛选条件</button>
+      <button type="button" class="gh-cta" @click="store.resetFilters()">
+        <UiIcon name="refresh" :size="14" />
+        <span>清空筛选条件</span>
+      </button>
     </div>
 
     <section
@@ -102,15 +109,55 @@ onMounted(() => {
         </div>
 
         <nav class="footer-links" aria-label="相关站点链接">
-          <a href="https://yezihack.github.io/" target="_blank" rel="noopener noreferrer">
-            个人博客 (yezihack.github.io) ↗
+          <a
+            class="icon-btn"
+            href="https://www.bailicode.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="主站主页 www.bailicode.com"
+            title="主站主页 · www.bailicode.com"
+          >
+            <UiIcon name="home" :size="16" />
           </a>
-          <a href="https://yezihack.github.io/home/" target="_blank" rel="noopener noreferrer">
-            百里主页 ↗
+          <a
+            class="icon-btn"
+            href="https://x.com/bailicode"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X 关于 @bailicode"
+            title="X 关于 · x.com/bailicode"
+          >
+            <UiIcon name="x" :size="15" />
           </a>
-          <a href="https://github.com/bailicode/hub" target="_blank" rel="noopener noreferrer">
-            站点源码 ↗
+          <a
+            class="icon-btn"
+            href="https://blog.bailicode.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="个人博客 blog.bailicode.com"
+            title="个人博客 · blog.bailicode.com"
+          >
+            <UiIcon name="book" :size="16" />
           </a>
+          <a
+            class="icon-btn"
+            href="https://github.com/bailicode/hub"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="站点源码"
+            title="站点源码 · github.com/bailicode/hub"
+          >
+            <UiIcon name="github" :size="16" />
+          </a>
+          <button
+            type="button"
+            class="icon-btn is-qr"
+            aria-label="微信视频号二维码"
+            title="微信视频号"
+            @click="qrDialogOpen = true"
+          >
+            <UiIcon name="wechat" :size="16" />
+          </button>
         </nav>
       </div>
 
@@ -119,6 +166,7 @@ onMounted(() => {
           type="button"
           class="footer-qr-thumb-btn"
           aria-label="点击放大百里觅码微信视频号二维码"
+          title="放大微信视频号二维码"
           @click="qrDialogOpen = true"
         >
           <span class="qr-frame qr-frame-compact">
@@ -132,15 +180,15 @@ onMounted(() => {
             />
           </span>
         </button>
-        <div class="footer-qr-copy">
-          <div class="footer-qr-title">微信扫一扫 · 关注视频号</div>
-          <p class="footer-qr-desc">
-            关注「百里觅码」，刷短视频快速发现高星开源项目与实战攻略
-          </p>
-          <button type="button" class="text-link-btn" style="padding-inline: 0" @click="qrDialogOpen = true">
-            放大二维码扫码 →
-          </button>
-        </div>
+        <button
+          type="button"
+          class="icon-btn"
+          aria-label="放大二维码扫码"
+          title="放大二维码扫码"
+          @click="qrDialogOpen = true"
+        >
+          <UiIcon name="qr-code" :size="16" />
+        </button>
       </div>
     </div>
   </footer>

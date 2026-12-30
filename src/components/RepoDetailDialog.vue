@@ -2,6 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { useCatalogStore } from '../stores/catalog'
 import { formatDate, formatStars } from '../utils/format'
+import UiIcon from './UiIcon.vue'
 
 const store = useCatalogStore()
 const dialogEl = ref<HTMLDialogElement | null>(null)
@@ -91,16 +92,17 @@ async function copyUrl(): Promise<void> {
           aria-label="关闭仓库详情"
           @click="dialogEl?.close()"
         >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
-          </svg>
+          <UiIcon name="close" :size="16" />
         </button>
       </div>
 
       <div class="dialog-meta-grid">
         <div>
           <div class="dialog-stat-label">GitHub Stars</div>
-          <div class="dialog-stat-val">★ {{ formatStars(repo.stars) }}</div>
+          <div class="dialog-stat-val dialog-stat-stars">
+            <UiIcon name="star" :size="14" />
+            <span>{{ formatStars(repo.stars) }}</span>
+          </div>
         </div>
         <div>
           <div class="dialog-stat-label">Forks</div>
@@ -137,7 +139,8 @@ async function copyUrl(): Promise<void> {
       <div class="dialog-footer">
         <div class="card-actions-left">
           <button type="button" class="subtle-btn" @click="copyUrl">
-            {{ copied ? '已复制仓库链接' : '复制 GitHub 链接' }}
+            <UiIcon :name="copied ? 'check' : 'copy'" :size="13" />
+            <span>{{ copied ? '已复制仓库链接' : '复制 GitHub 链接' }}</span>
           </button>
           <a
             v-if="repo.homepage"
@@ -147,7 +150,8 @@ async function copyUrl(): Promise<void> {
             target="_blank"
             rel="noopener noreferrer"
           >
-            官网 / 文档 ↗
+            <span>官网 / 文档</span>
+            <UiIcon name="external-link" :size="12" />
           </a>
         </div>
 
@@ -157,10 +161,9 @@ async function copyUrl(): Promise<void> {
           target="_blank"
           rel="noopener noreferrer"
         >
+          <UiIcon name="github" :size="14" />
           <span>打开 GitHub 仓库</span>
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-            <path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
+          <UiIcon name="external-link" :size="12" />
         </a>
       </div>
     </div>

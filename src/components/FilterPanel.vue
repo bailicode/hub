@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import { useCatalogStore } from '../stores/catalog'
 import type { SortMode } from '../shared/schema'
+import UiIcon from './UiIcon.vue'
 
 const store = useCatalogStore()
 const showAllTags = ref(false)
@@ -131,7 +132,8 @@ function onLanguageChange(event: Event): void {
           :aria-expanded="showAllTags"
           @click="showAllTags = !showAllTags"
         >
-          {{ showAllTags ? '收起标签' : `展开全部 ${store.availableTags.length} 个标签` }}
+          <UiIcon :name="showAllTags ? 'chevron-up' : 'chevron-down'" :size="13" />
+          <span>{{ showAllTags ? '收起标签' : `展开全部 ${store.availableTags.length} 个标签` }}</span>
         </button>
       </div>
     </div>
@@ -156,10 +158,12 @@ function onLanguageChange(event: Event): void {
           :aria-label="`移除标签 ${tag}`"
           @click="store.toggleTag(tag)"
         >
-          #{{ tag }} ×
+          <span>#{{ tag }}</span>
+          <UiIcon name="close" :size="12" />
         </button>
         <button type="button" class="text-link-btn" @click="store.resetFilters()">
-          重置全部筛选
+          <UiIcon name="refresh" :size="13" />
+          <span>重置全部筛选</span>
         </button>
       </div>
     </div>

@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import type { RepoItem, ViewMode } from '../shared/schema'
 import { useCatalogStore } from '../stores/catalog'
 import { formatStars, getLanguageColor } from '../utils/format'
+import UiIcon from './UiIcon.vue'
 
 const props = defineProps<{
   repo: RepoItem
@@ -70,9 +71,7 @@ async function copyUrl(): Promise<void> {
             <span>{{ repo.language }}</span>
           </span>
           <span class="star-pill" :aria-label="`${repo.stars} 颗星`">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5L12 17.3 6.2 20.4l1.1-6.5-4.7-4.6 6.5-.9L12 2.5Z" />
-            </svg>
+            <UiIcon name="star" :size="13" />
             <span>{{ formatStars(repo.stars) }}</span>
           </span>
         </div>
@@ -115,10 +114,12 @@ async function copyUrl(): Promise<void> {
       <footer class="card-footer">
         <div class="card-actions-left">
           <button type="button" class="subtle-btn" @click="store.openDetail(repo)">
-            详情<span class="visually-hidden"> {{ repo.name }}</span>
+            <UiIcon name="info" :size="13" />
+            <span>详情<span class="visually-hidden"> {{ repo.name }}</span></span>
           </button>
           <button type="button" class="subtle-btn" @click="copyUrl">
-            {{ copied ? '已复制' : '复制地址' }}<span class="visually-hidden"> {{ repo.name }}</span>
+            <UiIcon :name="copied ? 'check' : 'copy'" :size="13" />
+            <span>{{ copied ? '已复制' : '复制地址' }}<span class="visually-hidden"> {{ repo.name }}</span></span>
           </button>
         </div>
 
@@ -128,11 +129,10 @@ async function copyUrl(): Promise<void> {
           target="_blank"
           rel="noopener noreferrer"
         >
+          <UiIcon name="github" :size="14" />
           <span>前往 GitHub</span>
           <span class="visually-hidden"> {{ repo.fullName }}</span>
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-            <path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
+          <UiIcon name="external-link" :size="12" />
         </a>
       </footer>
     </template>
@@ -143,9 +143,7 @@ async function copyUrl(): Promise<void> {
         <span class="episode-badge">#{{ repo.episodeLabel }}</span>
         <div class="meta-stats">
           <span class="star-pill">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5L12 17.3 6.2 20.4l1.1-6.5-4.7-4.6 6.5-.9L12 2.5Z" />
-            </svg>
+            <UiIcon name="star" :size="12" />
             <span>{{ formatStars(repo.stars) }}</span>
           </span>
         </div>
@@ -192,7 +190,8 @@ async function copyUrl(): Promise<void> {
 
       <footer class="card-footer">
         <button type="button" class="subtle-btn" @click="store.openDetail(repo)">
-          详情<span class="visually-hidden"> {{ repo.name }}</span>
+          <UiIcon name="info" :size="13" />
+          <span>详情<span class="visually-hidden"> {{ repo.name }}</span></span>
         </button>
         <a
           class="gh-cta"
@@ -200,8 +199,10 @@ async function copyUrl(): Promise<void> {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <span>GitHub ↗</span>
+          <UiIcon name="github" :size="13" />
+          <span>GitHub</span>
           <span class="visually-hidden"> {{ repo.fullName }}</span>
+          <UiIcon name="external-link" :size="11" />
         </a>
       </footer>
     </template>

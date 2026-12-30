@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue'
+import UiIcon from './UiIcon.vue'
 
 const props = defineProps<{
   open: boolean
@@ -11,7 +12,7 @@ const emit = defineEmits<{
 
 const dialogEl = ref<HTMLDialogElement | null>(null)
 const qrUrl = `${import.meta.env.BASE_URL}images/wechat-channels-qr.webp`
-const logoUrl = `${import.meta.env.BASE_URL}images/logo.webp`
+const logoUrl = `${import.meta.env.BASE_URL}images/logo.svg`
 
 watch(
   () => props.open,
@@ -72,9 +73,7 @@ function onBackdropClick(e: MouseEvent): void {
           aria-label="关闭视频号二维码弹窗"
           @click="dialogEl?.close()"
         >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
-          </svg>
+          <UiIcon name="close" :size="16" />
         </button>
       </div>
 
@@ -98,14 +97,13 @@ function onBackdropClick(e: MouseEvent): void {
         <span class="qr-blog-hint">更多深度长文与技术笔记：</span>
         <a
           class="gh-cta"
-          href="https://yezihack.github.io/"
+          href="https://blog.bailicode.com"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <span>访问博客 yezihack.github.io</span>
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-            <path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
+          <UiIcon name="book" :size="13" />
+          <span>访问博客 blog.bailicode.com</span>
+          <UiIcon name="external-link" :size="12" />
         </a>
       </div>
     </div>

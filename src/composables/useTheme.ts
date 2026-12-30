@@ -1,4 +1,5 @@
 import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { wipeTheme, type ThemeOrigin } from '../utils/theme-wipe'
 
 type ExplicitScheme = 'light' | 'dark'
 const STORAGE_KEY = 'color-scheme'
@@ -49,25 +50,27 @@ export function useTheme() {
     applyMetaScheme(storedOverride.value)
   }
 
-  function toggleTheme(): void {
+  function toggleTheme(origin?: ThemeOrigin): void {
     const target: ExplicitScheme = renderedScheme.value === 'dark' ? 'light' : 'dark'
     const currentSystem = getSystemScheme()
-    if (target === currentSystem) {
-      storedOverride.value = null
-      try {
-        window.localStorage.removeItem(STORAGE_KEY)
-      } catch {
-        // Storage unavailable; apply in-memory anyway
+    wipeTheme(() => {
+      if (target === currentSystem) {
+        storedOverride.value = null
+        try {
+          window.localStorage.removeItem(STORAGE_KEY)
+        } catch {
+          // Storage unavailable; apply in-memory anyway
+        }
+      } else {
+        storedOverride.value = target
+        try {
+          window.localStorage.setItem(STORAGE_KEY, target)
+        } catch {
+          // Storage unavailable; apply in-memory anyway
+        }
       }
-    } else {
-      storedOverride.value = target
-      try {
-        window.localStorage.setItem(STORAGE_KEY, target)
-      } catch {
-        // Storage unavailable; apply in-memory anyway
-      }
-    }
-    applyMetaScheme(storedOverride.value)
+      applyMetaScheme(storedOverride.value)
+    }, origin)
   }
 
   onMounted(() => {

@@ -6,12 +6,28 @@ import { describe, expect, it } from 'vitest'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 
+const collectFiles = (dir: string): string[] => {
+  const results: string[] = []
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name)
+    if (entry.isDirectory()) {
+      results.push(...collectFiles(full))
+    } else {
+      results.push(full)
+    }
+  }
+  return results
+}
+
 describe('brand assets and site links guardrails', () => {
   it('ships optimized logo, favicon, and WeChat Channels QR assets within size budget', () => {
     const assets = [
       { rel: 'public/images/logo.webp', maxBytes: 40_000 },
+      { rel: 'public/images/brand/logo-app-icon.svg', maxBytes: 10_000 },
+      { rel: 'public/images/logo.svg', maxBytes: 10_000 },
       { rel: 'public/images/wechat-channels-qr.webp', maxBytes: 120_000 },
       { rel: 'public/favicon.png', maxBytes: 30_000 },
+      { rel: 'public/favicon.svg', maxBytes: 10_000 },
     ]
     for (const asset of assets) {
       const fullPath = path.join(ROOT, asset.rel)
@@ -22,11 +38,16 @@ describe('brand assets and site links guardrails', () => {
     }
   })
 
-  it('wires the blog URL https://yezihack.github.io/ into header, footer, and QR dialog', () => {
-    const files = ['src/components/TopBar.vue', 'src/components/WechatQrDialog.vue', 'src/App.vue']
-    for (const rel of files) {
+  it('wires main site and X links into header/footer, and keeps the blog URL in footer and QR dialog', () => {
+    for (const rel of ['src/components/TopBar.vue', 'src/App.vue']) {
       const content = fs.readFileSync(path.join(ROOT, rel), 'utf8')
-      expect(content, `${rel} must include blog URL`).toContain('https://yezihack.github.io/')
+      expect(content, `${rel} must include main site URL`).toContain('https://www.bailicode.com')
+      expect(content, `${rel} must include X URL`).toContain('https://x.com/bailicode')
+    }
+    for (const rel of ['src/App.vue', 'src/components/WechatQrDialog.vue']) {
+      const content = fs.readFileSync(path.join(ROOT, rel), 'utf8')
+      expect(content, `${rel} must include blog URL`).toContain('https://blog.bailicode.com')
+      expect(content, `${rel} must not keep legacy blog URL`).not.toContain('yezihack.github.io')
     }
   })
 
@@ -68,19 +89,6 @@ describe('brand assets and site links guardrails', () => {
 
     const viteConfig = fs.readFileSync(path.join(ROOT, 'vite.config.ts'), 'utf8')
     expect(viteConfig).not.toContain("'/github/'")
-
-    const collectFiles = (dir: string): string[] => {
-      const results: string[] = []
-      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-        const full = path.join(dir, entry.name)
-        if (entry.isDirectory()) {
-          results.push(...collectFiles(full))
-        } else {
-          results.push(full)
-        }
-      }
-      return results
-    }
 
     const scannedFiles = [
       ...collectFiles(path.join(ROOT, 'src')),
@@ -138,5 +146,85 @@ describe('brand assets and site links guardrails', () => {
     const refreshWorkflow = fs.readFileSync(path.join(ROOT, '.github/workflows/refresh-stars.yml'), 'utf8')
     expect(refreshWorkflow).toContain('uses: ./.github/workflows/deploy-cloudflare.yml')
     expect(refreshWorkflow).toContain('secrets: inherit')
+  })
+
+  it('uses unified theme-aware SVG icons with thesvg.org brand marks across the whole site', () => {
+    const iconComponent = fs.readFileSync(path.join(ROOT, 'src/components/UiIcon.vue'), 'utf8')
+    expect(iconComponent).toContain('https://thesvg.org/')
+    expect(iconComponent).toContain('currentColor')
+    expect(iconComponent).toContain('viewBox="0 0 24 24"')
+    expect(iconComponent).toContain('M12 .297c-6.63 0-12 5.373-12 12')
+    expect(iconComponent).toContain('M8.691 2.188C3.891 2.188 0 5.476 0 9.53')
+    expect(iconComponent).toContain('M14.234 10.162 22.977 0h-2.072')
+
+    for (const filePath of collectFiles(path.join(ROOT, 'src')).filter((f) => f.endsWith('.vue'))) {
+      const content = fs.readFileSync(filePath, 'utf8')
+      const rel = path.relative(ROOT, filePath).replaceAll('\\', '/')
+      if (rel !== 'src/components/UiIcon.vue') {
+        expect(content, `${rel} must use UiIcon instead of inline <svg>`).not.toContain('<svg')
+      }
+      expect(content, `${rel} must not use Unicode glyph icons`).not.toMatch(/[★↗→]/)
+      expect(content, `${rel} must not use raster brand logo`).not.toContain('logo.webp')
+    }
+
+    const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
+    expect(indexHtml).toContain('type="image/svg+xml" href="./favicon.svg"')
+    expect(indexHtml).toContain('type="image/png" href="./favicon.png"')
+  })
+
+  it('displays the official Bailiwork mortise-tenon SVG logo pack across site and favicon', () => {
+    const appIcon = fs.readFileSync(path.join(ROOT, 'public/images/brand/logo-app-icon.svg'), 'utf8')
+    const mortisePath = 'M 30 92 A 4 4 0 0 1 26 88 L 26 60 A 34 34 0 0 1 60 26'
+    expect(appIcon).toContain(mortisePath)
+    expect(appIcon).toContain('百里工作台 · 榫卯归心')
+
+    for (const rel of ['public/images/logo.svg', 'public/favicon.svg']) {
+      const content = fs.readFileSync(path.join(ROOT, rel), 'utf8')
+      expect(content, `${rel} must match the Bailiwork logo pack`).toContain(mortisePath)
+    }
+
+    for (const rel of ['src/components/TopBar.vue', 'src/components/WechatQrDialog.vue', 'src/App.vue']) {
+      const content = fs.readFileSync(path.join(ROOT, rel), 'utf8')
+      expect(content, `${rel} must display SVG brand logo`).toContain('images/logo.svg')
+    }
+  })
+
+  it('enforces icon-only header/footer links, Ctrl+K search, and 45° diagonal theme wipe', async () => {
+    const topBar = fs.readFileSync(path.join(ROOT, 'src/components/TopBar.vue'), 'utf8')
+    expect(topBar).toContain("e.key.toLowerCase() === 'k'")
+    expect(topBar).toContain('e.ctrlKey || e.metaKey')
+    expect(topBar).toContain('shortcutLabel')
+    expect(topBar).not.toContain("e.key === '/'")
+    expect(topBar).not.toContain('<span>博客</span>')
+    expect(topBar).not.toContain('<span>视频号</span>')
+
+    const appVue = fs.readFileSync(path.join(ROOT, 'src/App.vue'), 'utf8')
+    expect(appVue).not.toContain('<span>个人博客')
+    expect(appVue).not.toContain('<span>百里主页')
+    expect(appVue).not.toContain('<span>放大二维码扫码')
+
+    const css = fs.readFileSync(path.join(ROOT, 'src/style.css'), 'utf8')
+    expect(css).toContain('::view-transition-new(root)')
+    expect(css).toContain('@keyframes theme-wipe')
+    expect(css).toContain('clip-path: polygon(')
+    expect(css).toContain('var(--wipe-ax')
+
+    const { calcWipeGeometry } = await import('../src/utils/theme-wipe')
+    expect(calcWipeGeometry({ x: 100, y: 30 }, 1000, 800)).toEqual({
+      x: 0,
+      y: 0,
+      ax: (1000 + 800) * 1.02,
+      ay: 0,
+      bx: 0,
+      by: (1000 + 800) * 1.02,
+    })
+    expect(calcWipeGeometry({ x: 990, y: 790 }, 1000, 800)).toEqual({
+      x: 1000,
+      y: 800,
+      ax: -(1000 + 800) * 1.02,
+      ay: 0,
+      bx: 0,
+      by: -(1000 + 800) * 1.02,
+    })
   })
 })
